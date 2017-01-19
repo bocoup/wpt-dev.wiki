@@ -2,7 +2,7 @@
 
 Issue ID    | Title        | Created | Status
 ------------|--------------|---------|--------
-[681711](https://bugs.chromium.org/p/chromium/issues/detail?id=681711) | `<details>` element not updated on `<summary>` click | 17.01.16 | Unconfirmed
+[681711](https://bugs.chromium.org/p/chromium/issues/detail?id=681711) | `<details>` element not updated on `<summary>` click | 17.01.16 | Fixed
 
 **[testthewebforward.org](http://testthewebforward.org)**
 
