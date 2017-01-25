@@ -16,7 +16,7 @@ ID        | Type | Title        | Created | Status
 ----------|------|--------------|---------|--------
 [1332122](https://bugzilla.mozilla.org/show_bug.cgi?id=1332122) | Report | [webdriver] `POST /session/{session id}/url` times out for `file://` URLs | 17.01.18 | New
 
-**WebDriver specification**
+**[WebDriver specification](https://github.com/w3c/webdriver)**
 
 ID        | Type | Title        | Created | Status
 ----------|------|--------------|---------|--------
@@ -24,7 +24,7 @@ ID        | Type | Title        | Created | Status
 [668](https://github.com/w3c/webdriver/pull/668) | Patch | Improve handling of "location strategies" | 17.01.25 | Submitted
 [631](https://github.com/w3c/webdriver/issues/631) | Report | Get Alert Text: contradictory language | 17.01.24 | Submitted
 
-**webdriver-rust library**
+**[webdriver-rust](https://github.com/mozilla/webdriver-rust)**
 
 ID        | Type | Title        | Created | Status
 ----------|------|--------------|---------|--------
