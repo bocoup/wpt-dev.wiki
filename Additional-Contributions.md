@@ -1,32 +1,32 @@
 **Chromium**
 
-Issue ID    | Title        | Created | Status
-------------|--------------|---------|--------
-[681711](https://bugs.chromium.org/p/chromium/issues/detail?id=681711) | `<details>` element not updated on `<summary>` click | 17.01.16 | Fixed
+ID        | Type | Title        | Created | Status
+----------|------|--------------|---------|--------
+[681711](https://bugs.chromium.org/p/chromium/issues/detail?id=681711) | Report | `<details>` element not updated on `<summary>` click | 17.01.16 | Fixed
 
 **[testthewebforward.org](http://testthewebforward.org)**
 
-Issue ID    | Title        | Created | Status
-------------|--------------|---------|--------
-[40](https://github.com/w3c/testtwf-website-src/pull/40) | Faithfully render braces in generated markup | 17.01.10 | Merged
+ID        | Type | Title        | Created | Status
+----------|------|--------------|---------|--------
+[40](https://github.com/w3c/testtwf-website-src/pull/40) | Patch | Faithfully render braces in generated markup | 17.01.10 | Merged
 
 **Firefox**
 
-Issue ID    | Title        | Created | Status
-------------|--------------|---------|--------
-[1332122](https://bugzilla.mozilla.org/show_bug.cgi?id=1332122) | [webdriver] `POST /session/{session id}/url` times out for `file://` URLs | 17.01.18 | New
+ID        | Type | Title        | Created | Status
+----------|------|--------------|---------|--------
+[1332122](https://bugzilla.mozilla.org/show_bug.cgi?id=1332122) | Report | [webdriver] `POST /session/{session id}/url` times out for `file://` URLs | 17.01.18 | New
 
 **WebDriver specification**
 
-Issue ID    | Title        | Created | Status
-------------|--------------|---------|--------
-[667](https://github.com/w3c/webdriver/pull/667) | Specify argument to "getting a known element" | 17.01.25 | Submitted
-[668](https://github.com/w3c/webdriver/pull/668) | Improve handling of "location strategies" | 17.01.25 | Submitted
-[631](https://github.com/w3c/webdriver/issues/631) | Get Alert Text: contradictory language | 17.01.24 | Submitted
+ID        | Type | Title        | Created | Status
+----------|------|--------------|---------|--------
+[667](https://github.com/w3c/webdriver/pull/667) | Patch | Specify argument to "getting a known element" | 17.01.25 | Submitted
+[668](https://github.com/w3c/webdriver/pull/668) | Patch | Improve handling of "location strategies" | 17.01.25 | Submitted
+[631](https://github.com/w3c/webdriver/issues/631) | Report | Get Alert Text: contradictory language | 17.01.24 | Submitted
 
 **webdriver-rust library**
 
-Issue ID    | Title        | Created | Status
-------------|--------------|---------|--------
-[62](https://github.com/mozilla/webdriver-rust/pull/62) | Correct response headers | 17.01.24 | Merged
-[63](https://github.com/mozilla/webdriver-rust/issues/63) | Error response body specified incorrectly | Submitted
+ID        | Type | Title        | Created | Status
+----------|------|--------------|---------|--------
+[62](https://github.com/mozilla/webdriver-rust/pull/62) | Patch | Correct response headers | 17.01.24 | Merged
+[63](https://github.com/mozilla/webdriver-rust/issues/63) | Report | Error response body specified incorrectly | Submitted
