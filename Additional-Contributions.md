@@ -20,6 +20,7 @@ ID        | Type | Title        | Created | Status
 
 ID        | Type | Title        | Created | Status
 ----------|------|--------------|---------|--------
+[679](https://github.com/w3c/webdriver/pull/679) | Patch | Remove undefined argument | 17.01.26 | Submitted
 [667](https://github.com/w3c/webdriver/pull/667) | Patch | Specify argument to "getting a known element" | 17.01.25 | Submitted
 [668](https://github.com/w3c/webdriver/pull/668) | Patch | Improve handling of "location strategies" | 17.01.25 | Submitted
 [631](https://github.com/w3c/webdriver/issues/631) | Report | Get Alert Text: contradictory language | 17.01.24 | Submitted
