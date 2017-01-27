@@ -20,11 +20,11 @@ ID        | Type | Title        | Created | Status
 
 ID        | Type | Title        | Created | Status
 ----------|------|--------------|---------|--------
-[688](https://github.com/w3c/webdriver/pull/688) | Patch | Correct contradictory description | 17.01.27 | Submitted
+[688](https://github.com/w3c/webdriver/pull/688) | Patch | Correct contradictory description | 17.01.27 | Merged
 [679](https://github.com/w3c/webdriver/pull/679) | Patch | Remove undefined argument | 17.01.26 | Merged
 [667](https://github.com/w3c/webdriver/pull/667) | Patch | Specify argument to "getting a known element" | 17.01.25 | Merged
 [668](https://github.com/w3c/webdriver/pull/668) | Patch | Improve handling of "location strategies" | 17.01.25 | Merged
-[631](https://github.com/w3c/webdriver/issues/631) | Report | Get Alert Text: contradictory language | 17.01.24 | Submitted
+[631](https://github.com/w3c/webdriver/issues/631) | Report | Get Alert Text: contradictory language | 17.01.24 | Fixed
 
 **[webdriver-rust](https://github.com/mozilla/webdriver-rust)**
 
