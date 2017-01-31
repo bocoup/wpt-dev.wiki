@@ -32,3 +32,7 @@ ID        | Type | Title        | Created | Status
 ----------|------|--------------|---------|--------
 [62](https://github.com/mozilla/webdriver-rust/pull/62) | Patch | Correct response headers | 17.01.24 | Merged
 [63](https://github.com/mozilla/webdriver-rust/issues/63) | Report | Error response body specified incorrectly | 17.01.24 | Submitted
+
+**[`wdclient`](https://github.com/w3c/wdclient/) WebDriver client library**
+
+[2](https://github.com/w3c/wdclient/pull/2) | Patch | Implement `Client#send_raw_request` | 17.01.27 | Submitted
