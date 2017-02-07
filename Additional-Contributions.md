@@ -46,7 +46,7 @@ ID        | Type | Title        | Created | Status
 [4537](https://github.com/w3c/web-platform-tests/pull/4537) | Patch | add documentation strings to classes and methods in check_stability.py | 17.01.13 | Merged
 [4546](https://github.com/w3c/web-platform-tests/pull/4546) | Patch | remove releases method from GitHub class in check_stability.py | 17.01.17 | Merged
 [4566](https://github.com/w3c/web-platform-tests/pull/4566) | Patch | make travis directories dynamic | 17.01.19 | Merged
-[4651](https://github.com/w3c/web-platform-tests/pull/4651) | Patch | Add owner-agnostic stability commenter. | 17.01.30 | Submitted
+[4651](https://github.com/w3c/web-platform-tests/pull/4651) | Patch | Add owner-agnostic stability commenter. | 17.01.30 | Merged
 [4652](https://github.com/w3c/web-platform-tests/pull/4652) | Patch | mute commit log in travis build - fixes #4635 | 17.01.30 | Merged
 
 **[prbuildbot](https://github.com/w3c/prbuildbot/): (created by Bocoup based on some prior art from jgraham)**
