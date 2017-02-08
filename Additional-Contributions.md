@@ -15,6 +15,9 @@ ID        | Type | Title        | Created | Status
 ID        | Type | Title        | Created | Status
 ----------|------|--------------|---------|--------
 [1332122](https://bugzilla.mozilla.org/show_bug.cgi?id=1332122) | Report | [webdriver] `POST /session/{session id}/url` times out for `file://` URLs | 17.01.18 | New
+[1337464](https://bugzilla.mozilla.org/show_bug.cgi?id=1337464) | Report | Marionette hangs when navigating between document fragments on `about:blank` | 17.02.07 | New
+[1337898](https://bugzilla.mozilla.org/show_bug.cgi?id=1337898) | Report | Command sequence causes Marionette to hang | 17.02.08 | New
+[1337899](https://bugzilla.mozilla.org/show_bug.cgi?id=1337899) | Report | Bug 1337899 - Marionette rejects valid function body for "execute script" | 17.02.08 | New
 
 **[WebDriver specification](https://github.com/w3c/webdriver)**
 
