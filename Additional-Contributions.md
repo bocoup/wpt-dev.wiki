@@ -28,8 +28,8 @@ ID        | Type | Title        | Created | Status
 [667](https://github.com/w3c/webdriver/pull/667) | Patch | Specify argument to "getting a known element" | 17.01.25 | Merged
 [668](https://github.com/w3c/webdriver/pull/668) | Patch | Improve handling of "location strategies" | 17.01.25 | Merged
 [631](https://github.com/w3c/webdriver/issues/631) | Report | Get Alert Text: contradictory language | 17.01.24 | Fixed
-[744](https://github.com/w3c/webdriver/pull/744) | Patch | Correct character case in URL template | 17.02.08 | Submitted
-[745](https://github.com/w3c/webdriver/pull/745) | Patch | Get Window Rect: Make all parameters optional | 17.02.08 | Submitted
+[744](https://github.com/w3c/webdriver/pull/744) | Patch | Correct character case in URL template | 17.02.08 | Merged
+[745](https://github.com/w3c/webdriver/pull/745) | Patch | Get Window Rect: Make all parameters optional | 17.02.08 | Merged
 
 **[webdriver-rust](https://github.com/mozilla/webdriver-rust)**
 
@@ -42,7 +42,7 @@ ID        | Type | Title        | Created | Status
 
 ID        | Type | Title        | Created | Status
 ----------|------|--------------|---------|--------
-[2](https://github.com/w3c/wdclient/pull/2) | Patch | Implement `Client#send_raw_request` | 17.01.27 | Submitted
+[2](https://github.com/w3c/wdclient/pull/2) | Patch | Implement `Client#send_raw_request` | 17.01.27 | Merged
 
 **[web-platform-tests](https://github.com/w3c/web-platform-tests/)**
 
