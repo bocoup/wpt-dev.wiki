@@ -43,6 +43,8 @@ ID        | Type | Title        | Created | Status
 ID        | Type | Title        | Created | Status
 ----------|------|--------------|---------|--------
 [2](https://github.com/w3c/wdclient/pull/2) | Patch | Implement `Client#send_raw_request` | 17.01.27 | Merged
+[4](https://github.com/w3c/wdclient/pull/4) | Patch | Correct requests issued for window-related cmds | 17.03.27 | Merged
+[6](https://github.com/w3c/wdclient/pull/6) | Patch |  Correct URI for window-related session commands | 2017.02.07 | Merged
 
 **[web-platform-tests](https://github.com/w3c/web-platform-tests/)**
 
@@ -53,5 +55,21 @@ ID        | Type | Title        | Created | Status
 [4566](https://github.com/w3c/web-platform-tests/pull/4566) | Patch | make travis directories dynamic | 17.01.19 | Merged
 [4651](https://github.com/w3c/web-platform-tests/pull/4651) | Patch | Add owner-agnostic stability commenter. | 17.01.30 | Merged
 [4652](https://github.com/w3c/web-platform-tests/pull/4652) | Patch | mute commit log in travis build - fixes #4635 | 17.01.30 | Merged
+[4679](https://github.com/w3c/web-platform-tests/pull/4697) | Patch | Truncate data written to logs in C.I. environment | 17.02.01 | Merged
+[4745](https://github.com/w3c/web-platform-tests/pull/4745) | Patch | Sort stability test results by execution order | 17.02.06 | Submitted
 
 **[prbuildbot](https://github.com/w3c/prbuildbot/): (created by Bocoup based on some prior art from jgraham)**
+
+**[Web Platform Tests Tools](https://github.com/w3c/wpt-tools/)**
+
+ID        | Type | Title        | Created | Status
+----------|------|--------------|---------|--------
+[159](https://github.com/w3c/wpt-tools/pull/159) | Patch | Validate existence of test reference files | 17.02.03 | Submitted
+[161](https://github.com/w3c/wpt-tools/pull/161) | Patch | Runner: Improve UI during manifest generation | 17.02.06 | Submitted
+[163](https://github.com/w3c/wpt-tools/issues/163) | Report | `sslutils` cannot be used in the presence of environment variables that contain Unicode | 17.02.09 | Submitted
+
+**[Web Platform Tests JavaScript "Harness"](https://github.com/w3c/testharness.js)**
+
+ID        | Type | Title        | Created | Status
+----------|------|--------------|---------|--------
+[240](https://github.com/w3c/testharness.js/pull/240) | Patch | Fail in the presence of duplicate test names | 17.02.07 | Submitted
