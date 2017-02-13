@@ -30,6 +30,7 @@ ID        | Type | Title        | Created | Status
 [631](https://github.com/w3c/webdriver/issues/631) | Report | Get Alert Text: contradictory language | 17.01.24 | Fixed
 [744](https://github.com/w3c/webdriver/pull/744) | Patch | Correct character case in URL template | 17.02.08 | Merged
 [745](https://github.com/w3c/webdriver/pull/745) | Patch | Get Window Rect: Make all parameters optional | 17.02.08 | Merged
+[760](https://github.com/w3c/webdriver/issues/760) | Report | Inconsistent treatment of `null` | 17.02.10 | Submitted
 
 **[webdriver-rust](https://github.com/mozilla/webdriver-rust)**
 
