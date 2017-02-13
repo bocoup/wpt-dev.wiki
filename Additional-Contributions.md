@@ -31,6 +31,8 @@ ID        | Type | Title        | Created | Status
 [744](https://github.com/w3c/webdriver/pull/744) | Patch | Correct character case in URL template | 17.02.08 | Merged
 [745](https://github.com/w3c/webdriver/pull/745) | Patch | Get Window Rect: Make all parameters optional | 17.02.08 | Merged
 [760](https://github.com/w3c/webdriver/issues/760) | Report | Inconsistent treatment of `null` | 17.02.10 | Submitted
+[764](https://github.com/w3c/webdriver/pull/764) | Patch | Correct reference to error in example | 17.02.13 | Submitted
+[765](https://github.com/w3c/webdriver/issues/765) | Report | Resize/reposition capability | 17.02.13 | Submitted
 
 **[webdriver-rust](https://github.com/mozilla/webdriver-rust)**
 
