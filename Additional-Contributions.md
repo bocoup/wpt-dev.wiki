@@ -3,6 +3,7 @@
 ID        | Type | Title        | Created | Status
 ----------|------|--------------|---------|--------
 [681711](https://bugs.chromium.org/p/chromium/issues/detail?id=681711) | Report | `<details>` element not updated on `<summary>` click | 17.01.16 | Fixed
+[692204](https://bugs.chromium.org/p/chromium/issues/detail?id=692204) | Report | "Alternate" stylesheet incorrectly updated | 17.02.14 | Unconfirmed
 
 **[testthewebforward.org](http://testthewebforward.org)**
 
@@ -61,6 +62,7 @@ ID        | Type | Title        | Created | Status
 [4652](https://github.com/w3c/web-platform-tests/pull/4652) | Patch | mute commit log in travis build - fixes #4635 | 17.01.30 | Merged
 [4679](https://github.com/w3c/web-platform-tests/pull/4697) | Patch | Truncate data written to logs in C.I. environment | 17.02.01 | Merged
 [4745](https://github.com/w3c/web-platform-tests/pull/4745) | Patch | Sort stability test results by execution order | 17.02.06 | Submitted
+[4828](https://github.com/w3c/web-platform-tests/pull/4828) | Patch | [html] Account for bug that causes instability | 17.02.14 | Submitted
 
 **[prbuildbot](https://github.com/w3c/prbuildbot/): (created by Bocoup based on some prior art from jgraham)**
 
