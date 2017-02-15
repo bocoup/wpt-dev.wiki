@@ -47,7 +47,7 @@ ID        | Type | Title        | Created | Status
 ID        | Type | Title        | Created | Status
 ----------|------|--------------|---------|--------
 [2](https://github.com/w3c/wdclient/pull/2) | Patch | Implement `Client#send_raw_request` | 2017-01-27 | Merged
-[4](https://github.com/w3c/wdclient/pull/4) | Patch | Correct requests issued for window-related cmds | 2017-03-27 | Merged
+[4](https://github.com/w3c/wdclient/pull/4) | Patch | Correct requests issued for window-related cmds | 2017-02-03 | Merged
 [6](https://github.com/w3c/wdclient/pull/6) | Patch | Correct URI for window-related session commands | 2017-02-07 | Merged
 [7](https://github.com/w3c/wdclient/pull/7) | Patch | Correct URIs for script-related commands | 2017.02.13 | Merged
 
