@@ -1,4 +1,11 @@
-[[Additional Contributions]]
+## Our work
+
+- [[Flaky Test Log]] - investigation into Web Platform Tests that behave
+  inconsistently
+- [[Additional Contributions]] - improvements made to miscellaneous open source
+  projects as a result of this project's formally-defined work
+
+## References
 
 - Projects
   - [W3C's Web Platform Tests](https://github.com/w3c/web-platform-tests)
