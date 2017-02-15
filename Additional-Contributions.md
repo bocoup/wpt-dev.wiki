@@ -2,67 +2,67 @@
 
 ID        | Type | Title        | Created | Status
 ----------|------|--------------|---------|--------
-[681711](https://bugs.chromium.org/p/chromium/issues/detail?id=681711) | Report | `<details>` element not updated on `<summary>` click | 17.01.16 | Fixed
-[692204](https://bugs.chromium.org/p/chromium/issues/detail?id=692204) | Report | "Alternate" stylesheet incorrectly updated | 17.02.14 | Unconfirmed
+[681711](https://bugs.chromium.org/p/chromium/issues/detail?id=681711) | Report | `<details>` element not updated on `<summary>` click | 2017-01-16 | Fixed
+[692204](https://bugs.chromium.org/p/chromium/issues/detail?id=692204) | Report | "Alternate" stylesheet incorrectly updated | 2017-02-14 | Unconfirmed
 
 **[testthewebforward.org](http://testthewebforward.org)**
 
 ID        | Type | Title        | Created | Status
 ----------|------|--------------|---------|--------
-[40](https://github.com/w3c/testtwf-website-src/pull/40) | Patch | Faithfully render braces in generated markup | 17.01.10 | Merged
+[40](https://github.com/w3c/testtwf-website-src/pull/40) | Patch | Faithfully render braces in generated markup | 2017-01-10 | Merged
 
 **Firefox**
 
 ID        | Type | Title        | Created | Status
 ----------|------|--------------|---------|--------
-[1332122](https://bugzilla.mozilla.org/show_bug.cgi?id=1332122) | Report | [webdriver] `POST /session/{session id}/url` times out for `file://` URLs | 17.01.18 | New
-[1337464](https://bugzilla.mozilla.org/show_bug.cgi?id=1337464) | Report | Marionette hangs when navigating between document fragments on `about:blank` | 17.02.07 | New
-[1337898](https://bugzilla.mozilla.org/show_bug.cgi?id=1337898) | Report | Command sequence causes Marionette to hang | 17.02.08 | New
-[1337899](https://bugzilla.mozilla.org/show_bug.cgi?id=1337899) | Report | Bug 1337899 - Marionette rejects valid function body for "execute script" | 17.02.08 | New
+[1332122](https://bugzilla.mozilla.org/show_bug.cgi?id=1332122) | Report | [webdriver] `POST /session/{session id}/url` times out for `file://` URLs | 2017-01-18 | New
+[1337464](https://bugzilla.mozilla.org/show_bug.cgi?id=1337464) | Report | Marionette hangs when navigating between document fragments on `about:blank` | 2017-02-07 | New
+[1337898](https://bugzilla.mozilla.org/show_bug.cgi?id=1337898) | Report | Command sequence causes Marionette to hang | 2017-02-08 | New
+[1337899](https://bugzilla.mozilla.org/show_bug.cgi?id=1337899) | Report | Bug 1337899 - Marionette rejects valid function body for "execute script" | 2017-02-08 | New
 
 **[WebDriver specification](https://github.com/w3c/webdriver)**
 
 ID        | Type | Title        | Created | Status
 ----------|------|--------------|---------|--------
-[688](https://github.com/w3c/webdriver/pull/688) | Patch | Correct contradictory description | 17.01.27 | Merged
-[679](https://github.com/w3c/webdriver/pull/679) | Patch | Remove undefined argument | 17.01.26 | Merged
-[667](https://github.com/w3c/webdriver/pull/667) | Patch | Specify argument to "getting a known element" | 17.01.25 | Merged
-[668](https://github.com/w3c/webdriver/pull/668) | Patch | Improve handling of "location strategies" | 17.01.25 | Merged
-[631](https://github.com/w3c/webdriver/issues/631) | Report | Get Alert Text: contradictory language | 17.01.24 | Fixed
-[744](https://github.com/w3c/webdriver/pull/744) | Patch | Correct character case in URL template | 17.02.08 | Merged
-[745](https://github.com/w3c/webdriver/pull/745) | Patch | Get Window Rect: Make all parameters optional | 17.02.08 | Merged
-[760](https://github.com/w3c/webdriver/issues/760) | Report | Inconsistent treatment of `null` | 17.02.10 | Submitted
-[764](https://github.com/w3c/webdriver/pull/764) | Patch | Correct reference to error in example | 17.02.13 | Submitted
-[765](https://github.com/w3c/webdriver/issues/765) | Report | Resize/reposition capability | 17.02.13 | Submitted
+[688](https://github.com/w3c/webdriver/pull/688) | Patch | Correct contradictory description | 2017-01-27 | Merged
+[679](https://github.com/w3c/webdriver/pull/679) | Patch | Remove undefined argument | 2017-01-26 | Merged
+[667](https://github.com/w3c/webdriver/pull/667) | Patch | Specify argument to "getting a known element" | 2017-01-25 | Merged
+[668](https://github.com/w3c/webdriver/pull/668) | Patch | Improve handling of "location strategies" | 2017-01-25 | Merged
+[631](https://github.com/w3c/webdriver/issues/631) | Report | Get Alert Text: contradictory language | 2017-01-24 | Fixed
+[744](https://github.com/w3c/webdriver/pull/744) | Patch | Correct character case in URL template | 2017-02-08 | Merged
+[745](https://github.com/w3c/webdriver/pull/745) | Patch | Get Window Rect: Make all parameters optional | 2017-02-08 | Merged
+[760](https://github.com/w3c/webdriver/issues/760) | Report | Inconsistent treatment of `null` | 2017-02-10 | Submitted
+[764](https://github.com/w3c/webdriver/pull/764) | Patch | Correct reference to error in example | 2017-02-13 | Submitted
+[765](https://github.com/w3c/webdriver/issues/765) | Report | Resize/reposition capability | 2017-02-13 | Submitted
 
 **[webdriver-rust](https://github.com/mozilla/webdriver-rust)**
 
 ID        | Type | Title        | Created | Status
 ----------|------|--------------|---------|--------
-[62](https://github.com/mozilla/webdriver-rust/pull/62) | Patch | Correct response headers | 17.01.24 | Merged
-[63](https://github.com/mozilla/webdriver-rust/issues/63) | Report | Error response body specified incorrectly | 17.01.24 | Submitted
+[62](https://github.com/mozilla/webdriver-rust/pull/62) | Patch | Correct response headers | 2017-01-24 | Merged
+[63](https://github.com/mozilla/webdriver-rust/issues/63) | Report | Error response body specified incorrectly | 2017-01-24 | Submitted
 
 **[`wdclient` WebDriver client library](https://github.com/w3c/wdclient/)**
 
 ID        | Type | Title        | Created | Status
 ----------|------|--------------|---------|--------
-[2](https://github.com/w3c/wdclient/pull/2) | Patch | Implement `Client#send_raw_request` | 17.01.27 | Merged
-[4](https://github.com/w3c/wdclient/pull/4) | Patch | Correct requests issued for window-related cmds | 17.03.27 | Merged
-[6](https://github.com/w3c/wdclient/pull/6) | Patch | Correct URI for window-related session commands | 2017.02.07 | Merged
+[2](https://github.com/w3c/wdclient/pull/2) | Patch | Implement `Client#send_raw_request` | 2017-01-27 | Merged
+[4](https://github.com/w3c/wdclient/pull/4) | Patch | Correct requests issued for window-related cmds | 2017-03-27 | Merged
+[6](https://github.com/w3c/wdclient/pull/6) | Patch | Correct URI for window-related session commands | 2017-02-07 | Merged
 [7](https://github.com/w3c/wdclient/pull/7) | Patch | Correct URIs for script-related commands | 2017.02.13 | Merged
 
 **[web-platform-tests](https://github.com/w3c/web-platform-tests/)**
 
 ID        | Type | Title        | Created | Status
 ----------|------|--------------|---------|--------
-[4537](https://github.com/w3c/web-platform-tests/pull/4537) | Patch | add documentation strings to classes and methods in check_stability.py | 17.01.13 | Merged
-[4546](https://github.com/w3c/web-platform-tests/pull/4546) | Patch | remove releases method from GitHub class in check_stability.py | 17.01.17 | Merged
-[4566](https://github.com/w3c/web-platform-tests/pull/4566) | Patch | make travis directories dynamic | 17.01.19 | Merged
-[4651](https://github.com/w3c/web-platform-tests/pull/4651) | Patch | Add owner-agnostic stability commenter. | 17.01.30 | Merged
-[4652](https://github.com/w3c/web-platform-tests/pull/4652) | Patch | mute commit log in travis build - fixes #4635 | 17.01.30 | Merged
-[4679](https://github.com/w3c/web-platform-tests/pull/4697) | Patch | Truncate data written to logs in C.I. environment | 17.02.01 | Merged
-[4745](https://github.com/w3c/web-platform-tests/pull/4745) | Patch | Sort stability test results by execution order | 17.02.06 | Submitted
-[4828](https://github.com/w3c/web-platform-tests/pull/4828) | Patch | [html] Account for bug that causes instability | 17.02.14 | Submitted
+[4537](https://github.com/w3c/web-platform-tests/pull/4537) | Patch | add documentation strings to classes and methods in check_stability.py | 2017-01-13 | Merged
+[4546](https://github.com/w3c/web-platform-tests/pull/4546) | Patch | remove releases method from GitHub class in check_stability.py | 2017-01-17 | Merged
+[4566](https://github.com/w3c/web-platform-tests/pull/4566) | Patch | make travis directories dynamic | 2017-01-19 | Merged
+[4651](https://github.com/w3c/web-platform-tests/pull/4651) | Patch | Add owner-agnostic stability commenter. | 2017-01-30 | Merged
+[4652](https://github.com/w3c/web-platform-tests/pull/4652) | Patch | mute commit log in travis build - fixes #4635 | 2017-01-30 | Merged
+[4679](https://github.com/w3c/web-platform-tests/pull/4697) | Patch | Truncate data written to logs in C.I. environment | 2017-02-01 | Merged
+[4745](https://github.com/w3c/web-platform-tests/pull/4745) | Patch | Sort stability test results by execution order | 2017-02-06 | Submitted
+[4828](https://github.com/w3c/web-platform-tests/pull/4828) | Patch | [html] Account for bug that causes instability | 2017-02-14 | Submitted
 
 **[prbuildbot](https://github.com/w3c/prbuildbot/): (created by Bocoup based on some prior art from jgraham)**
 
@@ -70,12 +70,12 @@ ID        | Type | Title        | Created | Status
 
 ID        | Type | Title        | Created | Status
 ----------|------|--------------|---------|--------
-[159](https://github.com/w3c/wpt-tools/pull/159) | Patch | Validate existence of test reference files | 17.02.03 | Submitted
-[161](https://github.com/w3c/wpt-tools/pull/161) | Patch | Runner: Improve UI during manifest generation | 17.02.06 | Submitted
-[163](https://github.com/w3c/wpt-tools/issues/163) | Report | `sslutils` cannot be used in the presence of environment variables that contain Unicode | 17.02.09 | Submitted
+[159](https://github.com/w3c/wpt-tools/pull/159) | Patch | Validate existence of test reference files | 2017-02-03 | Submitted
+[161](https://github.com/w3c/wpt-tools/pull/161) | Patch | Runner: Improve UI during manifest generation | 2017-02-06 | Submitted
+[163](https://github.com/w3c/wpt-tools/issues/163) | Report | `sslutils` cannot be used in the presence of environment variables that contain Unicode | 2017-02-09 | Submitted
 
 **[Web Platform Tests JavaScript "Harness"](https://github.com/w3c/testharness.js)**
 
 ID        | Type | Title        | Created | Status
 ----------|------|--------------|---------|--------
-[240](https://github.com/w3c/testharness.js/pull/240) | Patch | Fail in the presence of duplicate test names | 17.02.07 | Submitted
+[240](https://github.com/w3c/testharness.js/pull/240) | Patch | Fail in the presence of duplicate test names | 2017-02-07 | Submitted
