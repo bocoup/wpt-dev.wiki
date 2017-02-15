@@ -1,9 +1,23 @@
-Test                                                                 | Discovered | Culprit  | Triaged    | Resolution
----------------------------------------------------------------------|------------|----------|------------|-----------
-`/html/browsers/offline/application-cache-api/api_update_error.html` | 2017-02-13 |          |            |
-`/service-workers/service-worker/request-end-to-end.https.html`      | 2017-02-13 | Test     | in progress |
-`/html/semantics/document-metadata/styling/LinkStyle.html`           | 2017-02-13 | Chromium | 2017-02-14 | [chromium/692204][chromium/692204], [wpt/4828][wpt/4828]
-`/html/browsers/the-window-object/window-open-noopener.html`         | 2017-02-14 |          |            |
+Test                                                                                                     | Discovered | Culprit  | Triaged    | Resolution
+---------------------------------------------------------------------------------------------------------|------------|----------|------------|-----------
+`/html/browsers/offline/application-cache-api/api_update_error.html`                                     | 2017-02-13 |          |            |
+`/service-workers/service-worker/request-end-to-end.https.html`                                          | 2017-02-13 | Test     | in progress |
+`/html/semantics/document-metadata/styling/LinkStyle.html`                                               | 2017-02-13 | Chromium | 2017-02-14 | [chromium/692204][chromium/692204], [wpt/4828][wpt/4828]
+`/html/browsers/the-window-object/window-open-noopener.html`                                             | 2017-02-14 |          |            |
+`/html/rendering/replaced-elements/attributes-for-embedded-content-and-images/img-dim.html`              | 2017-02-14 |          |            |
+`/html/rendering/replaced-elements/attributes-for-embedded-content-and-images/img_border_percent.xhtml`  | 2017-02-14 |          |            |
+`/html/rendering/replaced-elements/attributes-for-embedded-content-and-images/object_border_perc.xhtml`  | 2017-02-14 |          |            |
+`/html/rendering/non-replaced-elements/the-page/body_text_00ffff.xhtml`                                  | 2017-02-14 |          |            |
+`/html/rendering/non-replaced-elements/phrasing-content-0/font-element-text-decoration-color/001-a.html` | 2017-02-14 |          |            |
+`/html/rendering/non-replaced-elements/phrasing-content-0/font-element-text-decoration-color/001-q.html` | 2017-02-14 |          |            |
+`/html/rendering/replaced-elements/images/space.html`                                                    | 2017-02-14 |          |            |
+`/html/rendering/replaced-elements/attributes-for-embedded-content-and-images/object_border_pixel.xhtml` | 2017-02-14 |          |            |
+`/html/semantics/embedded-content/the-img-element/document-base-url.html`                                | 2017-02-14 |          |            |
+`/html/semantics/embedded-content/media-elements/error-codes/error.html`                                 | 2017-02-14 |          |            |
+`/html/semantics/embedded-content/media-elements/ready-states/autoplay.html`                             | 2017-02-14 |          |            |
+`/html/semantics/embedded-content/the-video-element/video_dynamic_poster_absolute.htm`                   | 2017-02-14 |          |            |
+`/html/semantics/forms/the-input-element/image01.html`                                                   | 2017-02-14 |          |            |
+
 
 [chromium/692204]: https://bugs.chromium.org/p/chromium/issues/detail?id=692204
 [wpt/4828]: https://github.com/w3c/web-platform-tests/pull/4828
