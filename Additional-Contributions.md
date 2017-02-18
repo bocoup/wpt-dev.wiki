@@ -31,8 +31,8 @@ ID        | Type | Title        | Created | Status
 [631](https://github.com/w3c/webdriver/issues/631) | Report | Get Alert Text: contradictory language | 2017-01-24 | Fixed
 [744](https://github.com/w3c/webdriver/pull/744) | Patch | Correct character case in URL template | 2017-02-08 | Merged
 [745](https://github.com/w3c/webdriver/pull/745) | Patch | Get Window Rect: Make all parameters optional | 2017-02-08 | Merged
-[760](https://github.com/w3c/webdriver/issues/760) | Report | Inconsistent treatment of `null` | 2017-02-10 | Submitted
-[764](https://github.com/w3c/webdriver/pull/764) | Patch | Correct reference to error in example | 2017-02-13 | Submitted
+[760](https://github.com/w3c/webdriver/issues/760) | Report | Inconsistent treatment of `null` | 2017-02-10 | Fixed
+[764](https://github.com/w3c/webdriver/pull/764) | Patch | Correct reference to error in example | 2017-02-13 | Merged
 [765](https://github.com/w3c/webdriver/issues/765) | Report | Resize/reposition capability | 2017-02-13 | Submitted
 
 **[webdriver-rust](https://github.com/mozilla/webdriver-rust)**
