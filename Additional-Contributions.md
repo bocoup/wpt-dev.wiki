@@ -75,7 +75,7 @@ ID        | Type | Title        | Created | Status
 [161](https://github.com/w3c/wpt-tools/pull/161) | Patch | Runner: Improve UI during manifest generation | 2017-02-06 | Submitted
 [163](https://github.com/w3c/wpt-tools/issues/163) | Report | `sslutils` cannot be used in the presence of environment variables that contain Unicode | 2017-02-09 | Submitted
 [165](https://github.com/w3c/wpt-tools/pull/165) | Patch | Improve certificate re-generation heuristic | 2017-02-15 | Submitted
-[166](https://github.com/w3c/wpt-tools/pull/166) | Patch | [wptserve] Forward keyword args to spawned process | 2017-02-17 | Submitted
+[166](https://github.com/w3c/wpt-tools/pull/166) | Patch | [wptserve] Forward keyword args to spawned process | 2017-02-17 | Merged
 
 **[Web Platform Tests JavaScript "Harness"](https://github.com/w3c/testharness.js)**
 
