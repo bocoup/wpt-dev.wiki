@@ -64,6 +64,7 @@ ID        | Type | Title        | Created | Status
 [4679](https://github.com/w3c/web-platform-tests/pull/4697) | Patch | Truncate data written to logs in C.I. environment | 2017-02-01 | Merged
 [4745](https://github.com/w3c/web-platform-tests/pull/4745) | Patch | Sort stability test results by execution order | 2017-02-06 | Submitted
 [4828](https://github.com/w3c/web-platform-tests/pull/4828) | Patch | [html] Account for bug that causes instability | 2017-02-14 | Submitted
+[4944](https://github.com/w3c/web-platform-tests/pull/4944) | Patch | [service-workers] Correct test cleanup logic | 2017-02-21 | Submitted
 
 **[prbuildbot](https://github.com/w3c/prbuildbot/): (created by Bocoup based on some prior art from jgraham)**
 
