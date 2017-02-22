@@ -13,8 +13,8 @@ Test                                                                            
 `/html/rendering/replaced-elements/images/space.html`                                                    | 2017-02-14 |          |            |
 `/html/rendering/replaced-elements/attributes-for-embedded-content-and-images/object_border_pixel.xhtml` | 2017-02-14 |          |            |
 `/html/semantics/embedded-content/the-img-element/document-base-url.html`                                | 2017-02-14 |          |            |
-`/html/semantics/embedded-content/media-elements/error-codes/error.html`                                 | 2017-02-14 |          |            |
-`/html/semantics/embedded-content/media-elements/ready-states/autoplay.html`                             | 2017-02-14 |          |            |
+`/html/semantics/embedded-content/media-elements/error-codes/error.html`                                 | 2017-02-14 | Chromium | 2017-02-22 | [chromium/695096][chromium/695096]
+`/html/semantics/embedded-content/media-elements/ready-states/autoplay.html`                             | 2017-02-14 | Chromium | 2017-02-22 | [chromium/695096][chromium/695096]
 `/html/semantics/embedded-content/the-video-element/video_dynamic_poster_absolute.htm`                   | 2017-02-14 |          |            |
 `/html/semantics/forms/the-input-element/image01.html`                                                   | 2017-02-14 |          |            |
 
@@ -24,3 +24,4 @@ Test                                                                            
 [wpt/4879]: https://github.com/w3c/web-platform-tests/pull/4879
 [wpt/4914]: https://github.com/w3c/web-platform-tests/pull/4914
 [wpt/4949]: https://github.com/w3c/web-platform-tests/pull/4949
+[chromium/695096]: https://bugs.chromium.org/p/chromium/issues/detail?id=695096
