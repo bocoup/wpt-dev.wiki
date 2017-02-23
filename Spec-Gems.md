@@ -8,3 +8,5 @@ Curious or satisfying things found in web standards specs.
     
     > Of a calendar, extrapolated to dates prior to its first adoption; of those used to adjust to or from the Julian calendar or Gregorian calendar.
 
+* [Section 2.3.5.10](https://html.spec.whatwg.org/#vaguer-moments-in-time) of the WHATWG HTML spec is titled _Vaguer Moments in Time_, which is a romantic notion.
+
