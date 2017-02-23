@@ -64,6 +64,8 @@ ID        | Type | Title        | Created | Status
 [4679](https://github.com/w3c/web-platform-tests/pull/4697) | Patch | Truncate data written to logs in C.I. environment | 2017-02-01 | Merged
 [4745](https://github.com/w3c/web-platform-tests/pull/4745) | Patch | Sort stability test results by execution order | 2017-02-06 | Merged
 [4944](https://github.com/w3c/web-platform-tests/pull/4944) | Patch | [service-workers] Correct test cleanup logic | 2017-02-21 | Submitted
+[4987](https://github.com/w3c/web-platform-tests/pull/4987) | Patch | Stability script: reimplement support for timeouts | 2017-02-22 | Merged
+[4989](https://github.com/w3c/web-platform-tests/pull/4989) | Patch | Stability script: guard against overridden streams | 2017-02-22 | Submitted
 
 **[prbuildbot](https://github.com/w3c/prbuildbot/): (created by Bocoup based on some prior art from jgraham)**
 
