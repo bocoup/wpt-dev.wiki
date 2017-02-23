@@ -10,3 +10,7 @@ Curious or satisfying things found in web standards specs.
 
 * [Section 2.3.5.10](https://html.spec.whatwg.org/#vaguer-moments-in-time) of the WHATWG HTML spec is titled _Vaguer Moments in Time_, which is a romantic notion.
 
+* > The DOMStringList interface is a non-fashionable retro way of representing a list of strings.
+    
+    -- [WHATWG HTML 2.6.3 The DOMStringList interface](https://html.spec.whatwg.org/#the-domstringlist-interface)
+
