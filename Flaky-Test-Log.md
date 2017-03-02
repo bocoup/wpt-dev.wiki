@@ -8,7 +8,7 @@ Test                                                                            
 `/2dcontext/drawing-images-to-the-canvas/drawimage_html_image_5.html`                                    | 2017-02-22 |          |            |
 `/2dcontext/line-styles/canvas_linestyles_linecap_001.htm`                                               | 2017-02-22 |          |            |
 `/2dcontext/drawing-images-to-the-canvas/drawimage_html_image_8.html`                                    | 2017-02-22 |          |            |
-`/eventsource/request-status-error.htm`                                                                  | 2017-02-22 |          |            |
+`/eventsource/request-status-error.htm`                                                                  | 2017-02-22 | Test     | 2017-03-02 | [wpt/5037][wpt/5037]
 `/FileAPI/url/url_xmlhttprequest_img.html`                                                               | 2017-02-22 |          |            |
 `/html/browsers/offline/application-cache-api/api_update_error.html`                                     | 2017-02-13 | Test     | 2017-02-21 | [wpt/4949][wpt/4949]
 `/html/semantics/document-metadata/styling/LinkStyle.html`                                               | 2017-02-13 | Chromium | 2017-02-14 | [chromium/692204][chromium/692204], [wpt/4828][wpt/4828]
@@ -37,3 +37,4 @@ Test                                                                            
 [wpt/4914]: https://github.com/w3c/web-platform-tests/pull/4914
 [wpt/4949]: https://github.com/w3c/web-platform-tests/pull/4949
 [chromium/695096]: https://bugs.chromium.org/p/chromium/issues/detail?id=695096
+[wpt/5037]: https://github.com/w3c/web-platform-tests/pull/5037
