@@ -4,6 +4,8 @@ ID        | Type | Title        | Created | Status
 ----------|------|--------------|---------|--------
 [681711](https://bugs.chromium.org/p/chromium/issues/detail?id=681711) | Report | `<details>` element not updated on `<summary>` click | 2017-01-16 | Fixed
 [692204](https://bugs.chromium.org/p/chromium/issues/detail?id=692204) | Report | "Alternate" stylesheet incorrectly updated | 2017-02-14 | Unconfirmed
+[702352](https://bugs.chromium.org/p/chromium/issues/detail?id=702352) | Report | ExtendableMessageEvent defaults to incorrect `ports` value | 2017-03-16 | Unconfirmed
+[702361](https://bugs.chromium.org/p/chromium/issues/detail?id=702361) | Report | ExtendableMessageEvent incorrectly tolerates `null` value | 2017-03-16 | Unconfirmed
 
 **[testthewebforward.org](http://testthewebforward.org)**
 
@@ -19,6 +21,8 @@ ID        | Type | Title        | Created | Status
 [1337464](https://bugzilla.mozilla.org/show_bug.cgi?id=1337464) | Report | Marionette hangs when navigating between document fragments on `about:blank` | 2017-02-07 | New
 [1337898](https://bugzilla.mozilla.org/show_bug.cgi?id=1337898) | Report | Command sequence causes Marionette to hang | 2017-02-08 | New
 [1337899](https://bugzilla.mozilla.org/show_bug.cgi?id=1337899) | Report | Bug 1337899 - Marionette rejects valid function body for "execute script" | 2017-02-08 | New
+[1347739](https://bugzilla.mozilla.org/show_bug.cgi?id=1347739) | Report | ExtendableMessageEvent `source` accessor crashes tab | 2017-03-15 | New
+[1348082](https://bugzilla.mozilla.org/show_bug.cgi?id=1348082) | Report | ExtendableMessageEvent `origin` is set incorrectly | 2017-03-16 | New
 
 **[WebDriver specification](https://github.com/w3c/webdriver)**
 
