@@ -1,5 +1,7 @@
 ## Our work
 
+- [[Service Worker Migration]] - incrementally moving the Chromium project's
+  tests for Service Workers to the Web Platform Tests project
 - [[Flaky Test Log]] - investigation into Web Platform Tests that behave
   inconsistently
 - [[Additional Contributions]] - improvements made to miscellaneous open source
