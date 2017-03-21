@@ -10,7 +10,7 @@ navigation-preload/get-state.html                           | 2017-03-03 | 2017-
 navigation-preload/request-headers.html                     | 2017-03-03 | 2017-03-16 | [2735443002](https://codereview.chromium.org/2735443002/)
 ServiceWorkerGlobalScope/extendable-message-event.html      | 2017-03-16 |            | [2751113005](https://codereview.chromium.org/2751113005/)
 ServiceWorkerGlobalScope/postmessage.html                   |            |            |
-ServiceWorkerGlobalScope/registration-attribute.html        |            |            |
+ServiceWorkerGlobalScope/registration-attribute.html        |            |            | Blocked on global state tracking solution: [w3c/ServiceWorker #1087](https://github.com/w3c/ServiceWorker/issues/1087)
 ServiceWorkerGlobalScope/unregister.html                    |            |            | Blocked on global state tracking solution: [w3c/ServiceWorker #1087](https://github.com/w3c/ServiceWorker/issues/1087)
 ServiceWorkerGlobalScope/update.html                        |            |            | Blocked on global state tracking solution: [w3c/ServiceWorker #1087](https://github.com/w3c/ServiceWorker/issues/1087)
 ~~webexposed/global-interface-listing-service-worker.html~~ |            |            | Asserts integration with other APIs currently provided by Chromium; not suitable for Web Platform Tests
