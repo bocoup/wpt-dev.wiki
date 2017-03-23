@@ -4,8 +4,8 @@ ID        | Type | Title        | Created | Status
 ----------|------|--------------|---------|--------
 [681711](https://bugs.chromium.org/p/chromium/issues/detail?id=681711) | Report | `<details>` element not updated on `<summary>` click | 2017-01-16 | Fixed
 [692204](https://bugs.chromium.org/p/chromium/issues/detail?id=692204) | Report | "Alternate" stylesheet incorrectly updated | 2017-02-14 | Unconfirmed
-[702352](https://bugs.chromium.org/p/chromium/issues/detail?id=702352) | Report | ExtendableMessageEvent defaults to incorrect `ports` value | 2017-03-16 | Unconfirmed
-[702361](https://bugs.chromium.org/p/chromium/issues/detail?id=702361) | Report | ExtendableMessageEvent incorrectly tolerates `null` value | 2017-03-16 | Unconfirmed
+[702352](https://bugs.chromium.org/p/chromium/issues/detail?id=702352) | Report | ExtendableMessageEvent defaults to incorrect `ports` value | 2017-03-16 | Available
+[702361](https://bugs.chromium.org/p/chromium/issues/detail?id=702361) | Report | ExtendableMessageEvent incorrectly tolerates `null` value | 2017-03-16 | Available
 
 **[testthewebforward.org](http://testthewebforward.org)**
 
