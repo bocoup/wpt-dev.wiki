@@ -6,6 +6,7 @@ ID        | Type | Title        | Created | Status
 [692204](https://bugs.chromium.org/p/chromium/issues/detail?id=692204) | Report | "Alternate" stylesheet incorrectly updated | 2017-02-14 | Unconfirmed
 [702352](https://bugs.chromium.org/p/chromium/issues/detail?id=702352) | Report | ExtendableMessageEvent defaults to incorrect `ports` value | 2017-03-16 | Available
 [702361](https://bugs.chromium.org/p/chromium/issues/detail?id=702361) | Report | ExtendableMessageEvent incorrectly tolerates `null` value | 2017-03-16 | Available
+[704658](https://bugs.chromium.org/p/chromium/issues/detail?id=704658) | Report | Service Workers: `Client` object's URL property does not describe "creation URL" | 2017-03-23 | Unconfirmed
 
 **[testthewebforward.org](http://testthewebforward.org)**
 
