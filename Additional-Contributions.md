@@ -42,6 +42,14 @@ ID        | Type | Title        | Created | Status
 [765](https://github.com/w3c/webdriver/issues/765) | Report | Resize/reposition capability | 2017-02-13 | Fixed
 [775](https://github.com/w3c/webdriver/pull/775) | Patch | Introduce capability: `setWindowRect` | 2017-02-15 | Merged
 
+**[Service Worker specification](https://github.com/w3c/ServiceWorker)**
+
+ID        | Type | Title        | Created | Status
+----------|------|--------------|---------|--------
+[1097](https://github.com/w3c/ServiceWorker) | Patch | Cast `resolveWith` argument to a Promise | 2017-03-30 | New
+[1096](https://github.com/w3c/ServiceWorker) | Patch | Correct typo | 2017-03-30 | New
+
+
 **[webdriver-rust](https://github.com/mozilla/webdriver-rust)**
 
 ID        | Type | Title        | Created | Status
@@ -90,3 +98,9 @@ ID        | Type | Title        | Created | Status
 ID        | Type | Title        | Created | Status
 ----------|------|--------------|---------|--------
 [240](https://github.com/w3c/testharness.js/pull/240) | Patch | Fail in the presence of duplicate test names | 2017-02-07 | Submitted
+
+**[Bikeshed specification authoring tool](https://github.com/tabatkins/bikeshed)**
+
+ID        | Type | Title        | Created | Status
+----------|------|--------------|---------|--------
+[968](https://github.com/tabatkins/bikeshed/issues/968) | Report | Crash when building latest version of Service Worker specification | 2017-03-30 | Fixed
