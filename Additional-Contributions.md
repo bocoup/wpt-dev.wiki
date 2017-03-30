@@ -41,6 +41,7 @@ ID        | Type | Title        | Created | Status
 [764](https://github.com/w3c/webdriver/pull/764) | Patch | Correct reference to error in example | 2017-02-13 | Merged
 [765](https://github.com/w3c/webdriver/issues/765) | Report | Resize/reposition capability | 2017-02-13 | Fixed
 [775](https://github.com/w3c/webdriver/pull/775) | Patch | Introduce capability: `setWindowRect` | 2017-02-15 | Merged
+[872](https://github.com/w3c/webdriver/issues/872) | Report | HTTP-Level DOS mitigation | 2017-03-29 | Closed
 
 **[Service Worker specification](https://github.com/w3c/ServiceWorker)**
 
