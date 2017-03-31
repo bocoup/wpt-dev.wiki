@@ -41,15 +41,15 @@ ID        | Type | Title        | Created | Status
 [764](https://github.com/w3c/webdriver/pull/764) | Patch | Correct reference to error in example | 2017-02-13 | Merged
 [765](https://github.com/w3c/webdriver/issues/765) | Report | Resize/reposition capability | 2017-02-13 | Fixed
 [775](https://github.com/w3c/webdriver/pull/775) | Patch | Introduce capability: `setWindowRect` | 2017-02-15 | Merged
-[872](https://github.com/w3c/webdriver/issues/872) | Report | HTTP-Level DOS mitigation | 2017-03-29 | Closed
+~~[872](https://github.com/w3c/webdriver/issues/872)~~ | Report | HTTP-Level DOS mitigation | 2017-03-29 | Closed
+[873](https://github.com/w3c/webdriver/pull/873) | Patch | Re-phrase language for branching logic | 2017-03-30 | Merged
 
 **[Service Worker specification](https://github.com/w3c/ServiceWorker)**
 
 ID        | Type | Title        | Created | Status
 ----------|------|--------------|---------|--------
-[1097](https://github.com/w3c/ServiceWorker) | Patch | Cast `resolveWith` argument to a Promise | 2017-03-30 | New
-[1096](https://github.com/w3c/ServiceWorker) | Patch | Correct typo | 2017-03-30 | New
-
+[1096](https://github.com/w3c/ServiceWorker/pull/1096) | Patch | Correct typo | 2017-03-30 | Merged
+~~[1097](https://github.com/w3c/ServiceWorker/pull/1097)~~ | Patch | Cast `resolveWith` argument to a Promise | 2017-03-30 | Invalid
 
 **[webdriver-rust](https://github.com/mozilla/webdriver-rust)**
 

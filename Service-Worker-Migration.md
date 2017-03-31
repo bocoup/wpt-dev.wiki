@@ -8,7 +8,7 @@ navigation-preload/broken-chunked-encoding.html             | 2017-03-03 | 2017-
 navigation-preload/chunked-encoding.html                    | 2017-03-03 | 2017-03-16 | [2735443002](https://codereview.chromium.org/2735443002/)
 navigation-preload/get-state.html                           | 2017-03-03 | 2017-03-16 | [2735443002](https://codereview.chromium.org/2735443002/)
 navigation-preload/request-headers.html                     | 2017-03-03 | 2017-03-16 | [2735443002](https://codereview.chromium.org/2735443002/)
-ServiceWorkerGlobalScope/extendable-message-event.html      | 2017-03-16 |            | [2751113005](https://codereview.chromium.org/2751113005/)
+ServiceWorkerGlobalScope/extendable-message-event.html      | 2017-03-16 | 2017-03-23 | [2751113005](https://codereview.chromium.org/2751113005/)
 ServiceWorkerGlobalScope/postmessage.html                   |            |            |
 ServiceWorkerGlobalScope/registration-attribute.html        |            |            | Blocked on global state tracking solution: [w3c/ServiceWorker #1087](https://github.com/w3c/ServiceWorker/issues/1087)
 ServiceWorkerGlobalScope/unregister.html                    |            |            | Blocked on global state tracking solution: [w3c/ServiceWorker #1087](https://github.com/w3c/ServiceWorker/issues/1087)
@@ -19,18 +19,18 @@ appcache-ordering-main.html                                 |            |      
 claim-not-using-registration.html                           |            |            |
 claim-using-registration.html                               |            |            |
 claim-with-redirect.html                                    |            |            |
-client-id.html                                              | 2017-03-27 |            | [2778903002](https://codereview.chromium.org/2778903002/)
-clients-get-client-types.html                               | 2017-03-27 |            | [2778903002](https://codereview.chromium.org/2778903002/)
-clients-get-cross-origin.html                               | 2017-03-27 |            | [2778903002](https://codereview.chromium.org/2778903002/)
-clients-get.html                                            | 2017-03-27 |            | [2778903002](https://codereview.chromium.org/2778903002/)
-clients-matchall-client-types.html                          | 2017-03-27 |            | [2778903002](https://codereview.chromium.org/2778903002/)
-clients-matchall.html                                       | 2017-03-27 |            | [2778903002](https://codereview.chromium.org/2778903002/)
-clients-matchall-include-uncontrolled.html                  | 2017-03-27 |            | [2778903002](https://codereview.chromium.org/2778903002/)
-clients-matchall-on-evaluation.html                         | 2017-03-27 |            | [2778903002](https://codereview.chromium.org/2778903002/)
-controller-on-load.html                                     |            |            |
-controller-on-reload.html                                   |            |            |
-extendable-event-async-waituntil.html                       |            |            |
-extendable-event-waituntil.html                             |            |            |
+client-id.html                                              | 2017-03-27 | 2017-03-31 | [2778903002](https://codereview.chromium.org/2778903002/)
+clients-get-client-types.html                               | 2017-03-27 | 2017-03-31 | [2778903002](https://codereview.chromium.org/2778903002/)
+clients-get-cross-origin.html                               | 2017-03-27 | 2017-03-31 | [2778903002](https://codereview.chromium.org/2778903002/)
+clients-get.html                                            | 2017-03-27 | 2017-03-31 | [2778903002](https://codereview.chromium.org/2778903002/)
+clients-matchall-client-types.html                          | 2017-03-27 | 2017-03-31 | [2778903002](https://codereview.chromium.org/2778903002/)
+clients-matchall.html                                       | 2017-03-27 | 2017-03-31 | [2778903002](https://codereview.chromium.org/2778903002/)
+clients-matchall-include-uncontrolled.html                  | 2017-03-27 | 2017-03-31 | [2778903002](https://codereview.chromium.org/2778903002/)
+clients-matchall-on-evaluation.html                         | 2017-03-27 | 2017-03-31 | [2778903002](https://codereview.chromium.org/2778903002/)
+controller-on-load.html                                     | 2017-03-28 | 2017-03-29 | [2778223003](https://codereview.chromium.org/2778223003/)
+controller-on-reload.html                                   | 2017-03-28 | 2017-03-29 | [2778223003](https://codereview.chromium.org/2778223003/)
+extendable-event-async-waituntil.html                       | 2017-03-31 |            | [2778903002](https://codereview.chromium.org/2778903002/)
+extendable-event-waituntil.html                             | 2017-03-31 |            | [2778903002](https://codereview.chromium.org/2778903002/)
 fetch-canvas-tainting.html                                  |            |            |
 fetch-cors-xhr.html                                         |            |            |
 fetch-csp.html                                              |            |            |
