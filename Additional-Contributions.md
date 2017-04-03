@@ -87,9 +87,11 @@ ID        | Type | Title        | Created | Status
 [5231](https://github.com/w3c/web-platform-tests/pull/5231) | Patch | Add running sauce labs to check_stability script | 2017-03-27 | Submitted
 
 **[prbuildbot](https://github.com/w3c/prbuildbot/): (created by Bocoup based on some prior art from jgraham)**
+
 ID        | Type | Title        | Created | Status
-[7](https://github.com/w3c/prbuildbot/pull/7 | Patch | fix commenting bug in prbuildbot | 2017-02-03 | Merged
-[8](https://github.com/w3c/prbuildbot/pull/8 | Patch | do not remove duplicate log lines | 2017-02-06 | Merged
+----------|------|--------------|---------|--------
+[7](https://github.com/w3c/prbuildbot/pull/7) | Patch | fix commenting bug in prbuildbot | 2017-02-03 | Merged
+[8](https://github.com/w3c/prbuildbot/pull/8) | Patch | do not remove duplicate log lines | 2017-02-06 | Merged
 [9](https://github.com/w3c/prbuildbot/pull/9) | Patch | add links to log comments | 2017-02-09 | Merged
 [10](https://github.com/w3c/prbuildbot/pull/10) | Patch | add w3c 3-clause BSD license | 2017-02-09 | Merged
 [11](https://github.com/w3c/prbuildbot/pull/11) | Patch | remove payload logging | 2017-02-16 | Merged
