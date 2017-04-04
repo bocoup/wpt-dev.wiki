@@ -84,7 +84,7 @@ ID        | Type | Title        | Created | Status
 [4987](https://github.com/w3c/web-platform-tests/pull/4987) | Patch | Stability script: reimplement support for timeouts | 2017-02-22 | Merged
 [4989](https://github.com/w3c/web-platform-tests/pull/4989) | Patch | Stability script: guard against overridden streams | 2017-02-22 | Submitted
 [4998](https://github.com/w3c/web-platform-tests/pull/4998) | Patch | show list of errors on inconsistent tests | 2017-02-23 | Merged
-[5231](https://github.com/w3c/web-platform-tests/pull/5231) | Patch | Add running sauce labs to check_stability script | 2017-03-27 | Submitted
+[5231](https://github.com/w3c/web-platform-tests/pull/5231) | Patch | Add sauce labs capability | 2017-03-27 | Submitted
 
 **[Web Platform Tests Tools](https://github.com/w3c/wpt-tools/)**
 
