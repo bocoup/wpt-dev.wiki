@@ -6,6 +6,7 @@
   inconsistently
 - [[Additional Contributions]] - improvements made to miscellaneous open source
   projects as a result of this project's formally-defined work
+- [[Additional-Contributions:-Mozilla]]
 
 ## References
 
