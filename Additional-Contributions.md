@@ -126,3 +126,9 @@ ID        | Type | Title        | Created | Status
 ID        | Type | Title        | Created | Status
 ----------|------|--------------|---------|--------
 [968](https://github.com/tabatkins/bikeshed/issues/968) | Report | Crash when building latest version of Service Worker specification | 2017-03-30 | Fixed
+
+**[TravisCI - Free continuous integration platform for GitHub projects](https://github.com/travis-ci/travis-ci)**
+
+ID        | Type | Title        | Created | Status
+----------|------|--------------|---------|--------
+[7578](https://github.com/travis-ci/travis-ci/issues/7578) | Report | Incorrect rev in TRAVIS_COMMIT_RANGE | 2017-04-05 | Submitted
