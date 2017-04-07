@@ -8,6 +8,7 @@ ID        | Type | Title        | Created | Status
 [702361](https://bugs.chromium.org/p/chromium/issues/detail?id=702361) | Report | ExtendableMessageEvent incorrectly tolerates `null` value | 2017-03-16 | Available
 [704658](https://bugs.chromium.org/p/chromium/issues/detail?id=704658) | Report | Service Workers: `Client` object's URL property does not describe "creation URL" | 2017-03-23 | Unconfirmed
 [705685](https://bugs.chromium.org/p/chromium/issues/detail?id=705685) | Report | Implement `Client#type` | 2017-03-27 | Unconfirmed
+[709591](https://bugs.chromium.org/p/chromium/issues/detail?id=709591) | Report | Lifecycle events incorrectly continue following rejection of any "extend lifetime" promise | 2017-04-07 | Unconfirmed
 
 **[testthewebforward.org](http://testthewebforward.org)**
 
