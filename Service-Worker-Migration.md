@@ -29,11 +29,11 @@ clients-matchall-include-uncontrolled.html                  | 2017-03-27 | 2017-
 clients-matchall-on-evaluation.html                         | 2017-03-27 | 2017-03-31 | [2778903002](https://codereview.chromium.org/2778903002/)
 controller-on-load.html                                     | 2017-03-28 | 2017-03-29 | [2778223003](https://codereview.chromium.org/2778223003/)
 controller-on-reload.html                                   | 2017-03-28 | 2017-03-29 | [2778223003](https://codereview.chromium.org/2778223003/)
-extendable-event-async-waituntil.html                       | 2017-03-31 |            | [2778903002](https://codereview.chromium.org/2778903002/)
-extendable-event-waituntil.html                             | 2017-03-31 |            | [2778903002](https://codereview.chromium.org/2778903002/)
-fetch-canvas-tainting.html                                  |            |            |
-fetch-cors-xhr.html                                         |            |            |
-fetch-csp.html                                              |            |            |
+extendable-event-async-waituntil.html                       | 2017-03-31 | 2017-04-07 | [2778903002](https://codereview.chromium.org/2778903002/)
+extendable-event-waituntil.html                             | 2017-03-31 | 2017-04-07 | [2778903002](https://codereview.chromium.org/2778903002/)
+fetch-canvas-tainting.html                                  | 2017-04-07 |            | [2805313003](https://codereview.chromium.org/2805313003/)
+fetch-cors-xhr.html                                         | 2017-04-07 |            | [2805313003](https://codereview.chromium.org/2805313003/)
+fetch-csp.html                                              | 2017-04-07 |            | [2805313003](https://codereview.chromium.org/2805313003/)
 fetch-event-async-respond-with.html                         |            |            |
 fetch-event.html                                            |            |            |
 fetch-event-network-error.html                              |            |            |
