@@ -15,7 +15,7 @@ ID        | Type | Title        | Created | Status
 
 ID        | Type | Title        | Created | Status
 ----------|------|--------------|---------|--------
-[1353466](https://bugzilla.mozilla.org/show_bug.cgi?id=1353466) | Report | Window opened with window.open, `noopener` feature cannot close itself | 2017-04-04 | Unconfirmed
+[1353466](https://bugzilla.mozilla.org/show_bug.cgi?id=1353466) | Report | Window opened with window.open, `noopener` feature cannot close itself | 2017-04-04 | New
 [1350858](https://bugzilla.mozilla.org/show_bug.cgi?id=1350858) | Report | window.opener returns the wrong browsing context after window.open(url, '_parent') _(opened by Simon Pieters based on tests in [WPT PR 5150](https://github.com/w3c/web-platform-tests/pull/5150))_ | 2017-03-27 | Assigned
 
 **Chromium**
