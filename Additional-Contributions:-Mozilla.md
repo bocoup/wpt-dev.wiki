@@ -7,9 +7,10 @@ ID        | Type | Title        | Created | Status
 [5131](https://github.com/w3c/web-platform-tests/pull/5131) | Patch | HTML: Add tests for auxiliary-browsing-contexts (7.1.2) | 2017-03-13 | Merged
 [5145](https://github.com/w3c/web-platform-tests/pull/5145) | Patch | HTML: Expand test coverage: default, `_blank` browsing context names | 2017-03-14 | Merged
 [5150](https://github.com/w3c/web-platform-tests/pull/5150) | Patch | HTML: Extend Test Coverage for _parent named browsing context (7.1.5) | 2017-03-15 | Merged
-[5233](https://github.com/w3c/web-platform-tests/pull/5233) | Patch | HTML: test coverage 7.1.5: `_top`, `_self`, existing contexts | 2017-03-27 | Submitted
+[5233](https://github.com/w3c/web-platform-tests/pull/5233) | Patch | HTML: test coverage 7.1.5: `_top`, `_self`, existing contexts | 2017-03-27 | Merged
 [5306](https://github.com/w3c/web-platform-tests/pull/5306) | Patch | HTML: Add tests for tokenization of noopener window.open feature | 2017-03-31 | Merged
-[5390](https://github.com/w3c/web-platform-tests/pull/5390) | Patch | HTML: Add tests for optional `window.open` position, size features | 2017-04-05 | Submitted
+[5390](https://github.com/w3c/web-platform-tests/pull/5390) | Patch | HTML: Add tests for optional `window.open` position, size features | 2017-04-05 | Merged
+
 **Firefox**
 
 ID        | Type | Title        | Created | Status
