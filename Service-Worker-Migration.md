@@ -46,7 +46,7 @@ fetch-request-css-base-url.html                             |            |      
 fetch-request-css-cross-origin-mime-check.html              |            |            |
 fetch-request-fallback.html                                 |            |            |
 fetch-request-html-imports.html                             |            |            |
-fetch-request-redirect.html                                 |            |            |
+~~fetch-request-redirect.html~~                             |            |            | migrated by horo@ (via [2755643004](https://codereview.chromium.org/2755643004/))
 fetch-request-resources.html                                |            |            |
 fetch-request-xhr.html                                      |            |            |
 fetch-response-taint.html                                   |            |            |
