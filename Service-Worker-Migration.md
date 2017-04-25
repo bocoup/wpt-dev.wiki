@@ -9,16 +9,16 @@ navigation-preload/chunked-encoding.html                    | 2017-03-03 | 2017-
 navigation-preload/get-state.html                           | 2017-03-03 | 2017-03-16 | [2735443002](https://codereview.chromium.org/2735443002/)
 navigation-preload/request-headers.html                     | 2017-03-03 | 2017-03-16 | [2735443002](https://codereview.chromium.org/2735443002/)
 ServiceWorkerGlobalScope/extendable-message-event.html      | 2017-03-16 | 2017-03-23 | [2751113005](https://codereview.chromium.org/2751113005/)
-ServiceWorkerGlobalScope/postmessage.html                   |            |            |
+ServiceWorkerGlobalScope/postmessage.html                   | 2017-03-21 | 2017-03-23 | [2763113002](https://codereview.chromium.org/2763113002/)
 ServiceWorkerGlobalScope/registration-attribute.html        |            |            | Blocked on global state tracking solution: [w3c/ServiceWorker #1087](https://github.com/w3c/ServiceWorker/issues/1087)
 ServiceWorkerGlobalScope/unregister.html                    |            |            | Blocked on global state tracking solution: [w3c/ServiceWorker #1087](https://github.com/w3c/ServiceWorker/issues/1087)
 ServiceWorkerGlobalScope/update.html                        |            |            | Blocked on global state tracking solution: [w3c/ServiceWorker #1087](https://github.com/w3c/ServiceWorker/issues/1087)
 ~~webexposed/global-interface-listing-service-worker.html~~ |            |            | Asserts integration with other APIs currently provided by Chromium; not suitable for Web Platform Tests
-websocket/websocket-in-service-worker.html                  |            |            |
+websocket/websocket-in-service-worker.html                  |            |            | Blocked on global state tracking solution: [w3c/ServiceWorker #1087](https://github.com/w3c/ServiceWorker/issues/1087)
 appcache-ordering-main.html                                 |            |            |
-claim-not-using-registration.html                           |            |            |
-claim-using-registration.html                               |            |            |
-claim-with-redirect.html                                    |            |            |
+claim-not-using-registration.html                           | 2017-03-21 | 2017-03-24 | [2763123002](https://codereview.chromium.org/2763123002/) (duplicative)
+claim-using-registration.html                               | 2017-03-21 | 2017-03-24 | [2763123002](https://codereview.chromium.org/2763123002/) (duplicative)
+claim-with-redirect.html                                    | 2017-03-21 | 2017-03-24 | [2763123002](https://codereview.chromium.org/2763123002/)
 client-id.html                                              | 2017-03-27 | 2017-03-31 | [2778903002](https://codereview.chromium.org/2778903002/)
 clients-get-client-types.html                               | 2017-03-27 | 2017-03-31 | [2778903002](https://codereview.chromium.org/2778903002/)
 clients-get-cross-origin.html                               | 2017-03-27 | 2017-03-31 | [2778903002](https://codereview.chromium.org/2778903002/)
