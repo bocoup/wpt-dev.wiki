@@ -38,7 +38,7 @@ fetch-event-async-respond-with.html                         | 2017-04-24 |      
 fetch-event.html                                            | 2017-04-24 |            | [2836233002](https://codereview.chromium.org/2836233002)
 fetch-event-network-error.html                              | 2017-04-24 |            | [2836233002](https://codereview.chromium.org/2836233002)
 fetch-event-respond-with-argument.html                      | 2017-04-24 |            | [2836233002](https://codereview.chromium.org/2836233002)
-fetch-event-respond-with-stops-propagation.html             |            |            |
+fetch-event-respond-with-stops-propagation.html             | 2017-04-24 |            | [2836233002](https://codereview.chromium.org/2836233002)
 fetch-frame-resource.html                                   |            |            |
 fetch-mixed-content-to-inscope.html                         |            |            |
 fetch-mixed-content-to-outscope.html                        |            |            |
