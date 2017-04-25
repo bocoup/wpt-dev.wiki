@@ -31,13 +31,13 @@ controller-on-load.html                                     | 2017-03-28 | 2017-
 controller-on-reload.html                                   | 2017-03-28 | 2017-03-29 | [2778223003](https://codereview.chromium.org/2778223003/)
 extendable-event-async-waituntil.html                       | 2017-03-31 | 2017-04-07 | [2778903002](https://codereview.chromium.org/2778903002/)
 extendable-event-waituntil.html                             | 2017-03-31 | 2017-04-07 | [2778903002](https://codereview.chromium.org/2778903002/)
-fetch-canvas-tainting.html                                  | 2017-04-07 |            | [2805313003](https://codereview.chromium.org/2805313003/)
-fetch-cors-xhr.html                                         | 2017-04-07 |            | [2805313003](https://codereview.chromium.org/2805313003/)
-fetch-csp.html                                              | 2017-04-07 |            | [2805313003](https://codereview.chromium.org/2805313003/)
-fetch-event-async-respond-with.html                         |            |            |
-fetch-event.html                                            |            |            |
-fetch-event-network-error.html                              |            |            |
-fetch-event-respond-with-argument.html                      |            |            |
+fetch-canvas-tainting.html                                  | 2017-04-07 | 2017-04-24 | [2805313003](https://codereview.chromium.org/2805313003/)
+fetch-cors-xhr.html                                         | 2017-04-07 | 2017-04-24 | [2805313003](https://codereview.chromium.org/2805313003/)
+fetch-csp.html                                              | 2017-04-07 | 2017-04-24 | [2805313003](https://codereview.chromium.org/2805313003/)
+fetch-event-async-respond-with.html                         | 2017-04-24 |            | [2836233002](https://codereview.chromium.org/2836233002)
+fetch-event.html                                            | 2017-04-24 |            | [2836233002](https://codereview.chromium.org/2836233002)
+fetch-event-network-error.html                              | 2017-04-24 |            | [2836233002](https://codereview.chromium.org/2836233002)
+fetch-event-respond-with-argument.html                      | 2017-04-24 |            | [2836233002](https://codereview.chromium.org/2836233002)
 fetch-event-respond-with-stops-propagation.html             |            |            |
 fetch-frame-resource.html                                   |            |            |
 fetch-mixed-content-to-inscope.html                         |            |            |
