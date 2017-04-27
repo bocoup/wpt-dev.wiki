@@ -47,6 +47,7 @@ ID        | Type | Title        | Created | Status
 [873](https://github.com/w3c/webdriver/pull/873) | Patch | Re-phrase language for branching logic | 2017-03-30 | Merged
 [892](https://github.com/w3c/webdriver/pull/892) | Patch | Correct algorithm definition | 2017-04-10 | Merged
 [883](https://github.com/w3c/webdriver/pull/883) | Patch | Simplify definition of "readiness state" | 2017-04-05 | Merged
+[901](https://github.com/w3c/webdriver/pull/901) | Patch | Correct specification of command arguments | 2017-04-24 | New
 
 **[Service Worker specification](https://github.com/w3c/ServiceWorker)**
 
@@ -54,6 +55,20 @@ ID        | Type | Title        | Created | Status
 ----------|------|--------------|---------|--------
 [1096](https://github.com/w3c/ServiceWorker/pull/1096) | Patch | Correct typo | 2017-03-30 | Merged
 ~~[1097](https://github.com/w3c/ServiceWorker/pull/1097)~~ | Patch | Cast `resolveWith` argument to a Promise | 2017-03-30 | Invalid
+[1132](https://github.com/w3c/ServiceWorker/pull/1132) | Patch | Remove duplicate step from "Update" algorithm | 2017-04-24 | Merged
+
+**[Permissions specification](https://github.com/w3c/permissions)**
+
+ID        | Type | Title        | Created | Status
+----------|------|--------------|---------|--------
+[143](https://github.com/w3c/permissions/pull/143) | Patch | chore(perm interface): Fix return value handling | 2017-04-26 | New
+
+**[Python](https://github.com/python/cpython)**
+
+ID        | Type | Title        | Created | Status
+----------|------|--------------|---------|--------
+[30160](https://bugs.python.org/issue30160) | Report | BaseHTTPRequestHandler.wfile: supported usage unclear | 2017-04-25 | Open
+[1300](https://github.com/python/cpython/pull/1300) | Patch | Clarify intended usage of request handler stream | 2017-04-26 | New
 
 **[webdriver-rust](https://github.com/mozilla/webdriver-rust)**
 
