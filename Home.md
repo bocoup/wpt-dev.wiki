@@ -4,7 +4,7 @@
   tests for Service Workers to the Web Platform Tests project
 - [[Flaky Test Log]] - investigation into Web Platform Tests that behave
   inconsistently
-- [[Additional Contributions]] - improvements made to miscellaneous open source
+- [[Additional Contributions:-Google]] - improvements made to miscellaneous open source
   projects as a result of this project's formally-defined work
 - [[Additional-Contributions:-Mozilla]]
 
