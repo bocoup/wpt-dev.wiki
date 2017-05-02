@@ -34,14 +34,14 @@ extendable-event-waituntil.html                             | 2017-03-31 | 2017-
 fetch-canvas-tainting.html                                  | 2017-04-07 | 2017-04-24 | [2805313003](https://codereview.chromium.org/2805313003/)
 fetch-cors-xhr.html                                         | 2017-04-07 | 2017-04-24 | [2805313003](https://codereview.chromium.org/2805313003/)
 fetch-csp.html                                              | 2017-04-07 | 2017-04-24 | [2805313003](https://codereview.chromium.org/2805313003/)
-fetch-event-async-respond-with.html                         | 2017-04-24 |            | [2836233002](https://codereview.chromium.org/2836233002)
-fetch-event.html                                            | 2017-04-24 |            | [2836233002](https://codereview.chromium.org/2836233002)
-fetch-event-network-error.html                              | 2017-04-24 |            | [2836233002](https://codereview.chromium.org/2836233002)
-fetch-event-respond-with-argument.html                      | 2017-04-24 |            | [2836233002](https://codereview.chromium.org/2836233002)
-fetch-event-respond-with-stops-propagation.html             | 2017-04-24 |            | [2836233002](https://codereview.chromium.org/2836233002)
-fetch-frame-resource.html                                   |            |            |
-fetch-mixed-content-to-inscope.html                         |            |            |
-fetch-mixed-content-to-outscope.html                        |            |            |
+fetch-event-async-respond-with.html                         | 2017-04-24 | 2017-05-01 | [2836233002](https://codereview.chromium.org/2836233002)
+fetch-event.html                                            | 2017-04-24 | 2017-05-01 | [2836233002](https://codereview.chromium.org/2836233002)
+fetch-event-network-error.html                              | 2017-04-24 | 2017-05-01 | [2836233002](https://codereview.chromium.org/2836233002)
+fetch-event-respond-with-argument.html                      | 2017-04-24 | 2017-05-01 | [2836233002](https://codereview.chromium.org/2836233002)
+fetch-event-respond-with-stops-propagation.html             | 2017-04-24 | 2017-05-01 | [2836233002](https://codereview.chromium.org/2836233002)
+fetch-frame-resource.html                                   | 2017-05-02 |            | [2859653002](https://codereview.chromium.org/2859653002/)
+fetch-mixed-content-to-inscope.html                         | 2017-05-02 |            | [2859653002](https://codereview.chromium.org/2859653002/)
+fetch-mixed-content-to-outscope.html                        | 2017-05-02 |            | [2859653002](https://codereview.chromium.org/2859653002/)
 fetch-request-css-base-url.html                             |            |            |
 fetch-request-css-cross-origin-mime-check.html              |            |            |
 fetch-request-fallback.html                                 |            |            |
@@ -49,7 +49,7 @@ fetch-request-html-imports.html                             |            |      
 ~~fetch-request-redirect.html~~                             |            |            | migrated by horo@ (via [2755643004](https://codereview.chromium.org/2755643004/))
 fetch-request-resources.html                                |            |            |
 fetch-request-xhr.html                                      |            |            |
-fetch-response-taint.html                                   |            |            |
+fetch-response-taint.html                                   | 2017-05-02 |            | [2856863003](https://codereview.chromium.org/2856863003/)
 fetch-response-xhr.html                                     |            |            |
 getregistration.html                                        |            |            |
 getregistrations.html                                       |            |            |
