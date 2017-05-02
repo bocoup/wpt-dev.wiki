@@ -63,6 +63,12 @@ ID        | Type | Title        | Created | Status
 ----------|------|--------------|---------|--------
 [143](https://github.com/w3c/permissions/pull/143) | Patch | chore(perm interface): Fix return value handling | 2017-04-26 | New
 
+**[Fetch specification](https://github.com/whatwg/fetch)**
+
+ID        | Type | Title        | Created | Status
+----------|------|--------------|---------|--------
+[533](https://github.com/whatwg/fetch/pull/533) | Patch | Editorial: correct typo | 2017-05-01 | Merged
+
 **[Python](https://github.com/python/cpython)**
 
 ID        | Type | Title        | Created | Status
