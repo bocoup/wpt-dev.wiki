@@ -104,3 +104,12 @@ ID        | Type | Title        | Created | Status
 ----------|------|--------------|---------|--------
 [359](https://github.com/w3c/permissions/pull/143) | Report | [EnforceRange] should normatively specify RangeError | 2017-05-10 | New
 
+
+**[WebRTC specification](https://github.com/w3c/webrtc-pc)**
+
+ID        | Type | Title        | Created | Status
+----------|------|--------------|---------|--------
+[1195](https://github.com/w3c/webrtc-pc/issues/1195) | Report | iceCandidatePoolSize type mismatch (minor spec bug) | 2017-05-10 | New
+
+
+
