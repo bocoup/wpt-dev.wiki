@@ -27,6 +27,7 @@ ID        | Type | Title        | Created | Status
 [1347739](https://bugzilla.mozilla.org/show_bug.cgi?id=1347739) | Report | ExtendableMessageEvent `source` accessor crashes tab | 2017-03-15 | New
 [1348082](https://bugzilla.mozilla.org/show_bug.cgi?id=1348082) | Report | ExtendableMessageEvent `origin` is set incorrectly | 2017-03-16 | New
 [1356614](https://bugzilla.mozilla.org/show_bug.cgi?id=1356614) | Report | Response parsing inconsistent following a 204 response | 2017-04-14 | New
+[1363815](https://bugzilla.mozilla.org/show_bug.cgi?id=1363815) | report | RTCPeerConnection: Attempting to view RTCPeerConnection.prototype contents in web console results in TypeError | 2017-05-10 | New
 
 **[WebDriver specification](https://github.com/w3c/webdriver)**
 
@@ -95,3 +96,11 @@ ID        | Type | Title        | Created | Status
 ----------|------|--------------|---------|--------
 [7578](https://github.com/travis-ci/travis-ci/issues/7578) | Report | Incorrect rev in TRAVIS_COMMIT_RANGE | 2017-04-05 | Submitted
 [7607](https://github.com/travis-ci/travis-ci/issues/7607) | Report | Timeout following successful build | 2017-04-12 | Submitted
+
+
+**[WebIDL specification](https://github.com/heycam/webidl)**
+
+ID        | Type | Title        | Created | Status
+----------|------|--------------|---------|--------
+[359](https://github.com/w3c/permissions/pull/143) | Report | [EnforceRange] should normatively specify RangeError | 2017-05-10 | New
+
