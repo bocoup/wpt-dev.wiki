@@ -39,36 +39,36 @@ fetch-event.html                                            | 2017-04-24 | 2017-
 fetch-event-network-error.html                              | 2017-04-24 | 2017-05-01 | [2836233002](https://codereview.chromium.org/2836233002)
 fetch-event-respond-with-argument.html                      | 2017-04-24 | 2017-05-01 | [2836233002](https://codereview.chromium.org/2836233002)
 fetch-event-respond-with-stops-propagation.html             | 2017-04-24 | 2017-05-01 | [2836233002](https://codereview.chromium.org/2836233002)
-fetch-frame-resource.html                                   | 2017-05-02 |            | [2859653002](https://codereview.chromium.org/2859653002/)
-fetch-mixed-content-to-inscope.html                         | 2017-05-02 |            | [2859653002](https://codereview.chromium.org/2859653002/)
-fetch-mixed-content-to-outscope.html                        | 2017-05-02 |            | [2859653002](https://codereview.chromium.org/2859653002/)
-fetch-request-css-base-url.html                             |            |            |
-fetch-request-css-cross-origin-mime-check.html              |            |            |
-fetch-request-fallback.html                                 |            |            |
-fetch-request-html-imports.html                             |            |            |
+fetch-frame-resource.html                                   | 2017-05-02 | 2017-05-03 | [2859653002](https://codereview.chromium.org/2859653002/)
+fetch-mixed-content-to-inscope.html                         | 2017-05-02 | 2017-05-03 | [2859653002](https://codereview.chromium.org/2859653002/)
+fetch-mixed-content-to-outscope.html                        | 2017-05-02 | 2017-05-03 | [2859653002](https://codereview.chromium.org/2859653002/)
+fetch-request-css-base-url.html                             | 2017-05-05 | 2017-05-09 | [2862353002](https://codereview.chromium.org/2862353002/)
+fetch-request-css-cross-origin-mime-check.html              | 2017-05-03 | 2017-05-09 | [2858933003](https://codereview.chromium.org/2858933003/)
+fetch-request-fallback.html                                 | 2017-05-03 | 2017-05-09 | [2858933003](https://codereview.chromium.org/2858933003/)
+fetch-request-html-imports.html                             | 2017-05-04 | 2017-05-05 | [2858093002](https://codereview.chromium.org/2858093002/)
 ~~fetch-request-redirect.html~~                             |            |            | migrated by horo@ (via [2755643004](https://codereview.chromium.org/2755643004/))
-fetch-request-resources.html                                |            |            |
-fetch-request-xhr.html                                      |            |            |
-fetch-response-taint.html                                   | 2017-05-02 |            | [2856863003](https://codereview.chromium.org/2856863003/)
-fetch-response-xhr.html                                     |            |            |
-getregistration.html                                        |            |            |
-getregistrations.html                                       |            |            |
+fetch-request-resources.html                                | 2017-05-04 | 2017-05-05 | [2858093002](https://codereview.chromium.org/2858093002/)
+fetch-request-xhr.html                                      | 2017-05-05 | 2017-05-09 | [2862353002](https://codereview.chromium.org/2862353002/)
+fetch-response-taint.html                                   | 2017-05-02 | 2017-05-05 | [2856863003](https://codereview.chromium.org/2856863003/)
+fetch-response-xhr.html                                     | 2017-05-05 | 2017-05-09 | [2862353002](https://codereview.chromium.org/2862353002/)
+getregistration.html                                        | 2017-05-03 | 2017-05-03 | [2853383004](https://codereview.chromium.org/2853383004/)
+getregistrations.html                                       | 2017-05-03 | 2017-05-03 | [2853383004](https://codereview.chromium.org/2853383004/)
 http-to-https-redirect-and-register.html                    |            |            |
 immutable-prototype-serviceworker.html                      |            |            |
-importScripts.html                                          |            |            |
-indexeddb.html                                              |            |            |
-insecure-parent-frame.html                                  |            |            |
-install-event-type.html                                     |            |            |
-interfaces.html                                             |            |            |
-invalid-blobtype.html                                       |            |            |
-invalid-header.html                                         |            |            |
+importScripts.html                                          | 2017-05-05 | 2017-05-08 | [2864783002](https://codereview.chromium.org/2864783002/)
+indexeddb.html                                              | 2017-05-05 |            | [2867573002](https://codereview.chromium.org/2867573002/)
+insecure-parent-frame.html                                  | 2017-05-09 |            | [2869093002](https://codereview.chromium.org/2869093002/)
+install-event-type.html                                     | 2017-05-09 |            | [2865313003](https://codereview.chromium.org/2865313003/)
+interfaces.html                                             | 2017-05-09 |            | [2865313003](https://codereview.chromium.org/2865313003/)
+invalid-blobtype.html                                       | 2017-05-09 |            | [2865313003](https://codereview.chromium.org/2865313003/)
+invalid-header.html                                         | 2017-05-09 |            | [2865313003](https://codereview.chromium.org/2865313003/)
 iso-latin1-header.html                                      |            |            |
-multiple-register.html                                      |            |            |
-navigation-redirect-body.html                               |            |            |
-navigation-redirect.html                                    |            |            |
-navigation-redirect-to-http.html                            |            |            |
-onactivate-script-error.html                                |            |            |
-oninstall-script-error.html                                 |            |            |
+multiple-register.html                                      | 2017-05-09 |            | [2865313003](https://codereview.chromium.org/2865313003/)
+navigation-redirect-body.html                               | 2017-05-10 |            | [2872363002](https://codereview.chromium.org/2872363002/)
+navigation-redirect.html                                    | 2017-05-10 |            | [2872363002](https://codereview.chromium.org/2872363002/)
+navigation-redirect-to-http.html                            | 2017-05-10 |            | [2872363002](https://codereview.chromium.org/2872363002/)
+onactivate-script-error.html                                | 2017-05-10 |            | [2872363002](https://codereview.chromium.org/2872363002/)
+oninstall-script-error.html                                 | 2017-05-10 |            | [2873373004](https://codereview.chromium.org/2873373004/)
 opaque-response-in-memorycache.html                         |            |            |
 performance-timeline.html                                   |            |            |
 postmessage.html                                            |            |            |
