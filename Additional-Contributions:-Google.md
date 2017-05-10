@@ -49,7 +49,7 @@ ID        | Type | Title        | Created | Status
 [873](https://github.com/w3c/webdriver/pull/873) | Patch | Re-phrase language for branching logic | 2017-03-30 | Merged
 [892](https://github.com/w3c/webdriver/pull/892) | Patch | Correct algorithm definition | 2017-04-10 | Merged
 [883](https://github.com/w3c/webdriver/pull/883) | Patch | Simplify definition of "readiness state" | 2017-04-05 | Merged
-[901](https://github.com/w3c/webdriver/pull/901) | Patch | Correct specification of command arguments | 2017-04-24 | New
+[901](https://github.com/w3c/webdriver/pull/901) | Patch | Correct specification of command arguments | 2017-04-24 | Merged
 
 **[Service Worker specification](https://github.com/w3c/ServiceWorker)**
 
