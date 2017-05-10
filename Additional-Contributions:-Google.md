@@ -71,6 +71,7 @@ ID        | Type | Title        | Created | Status
 ID        | Type | Title        | Created | Status
 ----------|------|--------------|---------|--------
 [533](https://github.com/whatwg/fetch/pull/533) | Patch | Editorial: correct typo | 2017-05-01 | Merged
+[537](https://github.com/whatwg/fetch/pull/537) | Patch | Editorial: rename "basic fetch" to "scheme fetch" | 2017-05-03 | Merged
 
 **[Python](https://github.com/python/cpython)**
 
