@@ -9,6 +9,7 @@ ID        | Type | Title        | Created | Status
 [704658](https://bugs.chromium.org/p/chromium/issues/detail?id=704658) | Report | Service Workers: `Client` object's URL property does not describe "creation URL" | 2017-03-23 | Unconfirmed
 [705685](https://bugs.chromium.org/p/chromium/issues/detail?id=705685) | Report | Implement `Client#type` | 2017-03-27 | Unconfirmed
 [709591](https://bugs.chromium.org/p/chromium/issues/detail?id=709591) | Report | Lifecycle events incorrectly continue following rejection of any "extend lifetime" promise | 2017-04-07 | Unconfirmed
+[723037](https://bugs.chromium.org/p/chromium/issues/detail?id=723037) | Report | Pass the web-platform-test: register-wait-forever-in-install.https.html | 2017-05-16 | Available
 
 **[testthewebforward.org](http://testthewebforward.org)**
 
@@ -29,6 +30,7 @@ ID        | Type | Title        | Created | Status
 ~~[1356614](https://bugzilla.mozilla.org/show_bug.cgi?id=1356614)~~ | Report | Response parsing inconsistent following a 204 response | 2017-04-14 | Invalid
 [1363815](https://bugzilla.mozilla.org/show_bug.cgi?id=1363815) | Report | RTCPeerConnection: Attempting to view RTCPeerConnection.prototype contents in web console results in TypeError | 2017-05-10 | New
 [1363848](https://bugzilla.mozilla.org/show_bug.cgi?id=1363848) | Report | Service Workers should intercept redirects for "manual" requests | 2017-05-10 | New
+[1365299](https://bugzilla.mozilla.org/show_bug.cgi?id=1365299) | Report | Response `redirected` attribute set incorrectly for intercepted requests | 2017-05-16 | New
 
 **[WebDriver specification](https://github.com/w3c/webdriver)**
 
