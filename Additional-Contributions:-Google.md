@@ -27,7 +27,7 @@ ID        | Type | Title        | Created | Status
 [1337899](https://bugzilla.mozilla.org/show_bug.cgi?id=1337899) | Report | Bug 1337899 - Marionette rejects valid function body for "execute script" | 2017-02-08 | New
 [1347739](https://bugzilla.mozilla.org/show_bug.cgi?id=1347739) | Report | ExtendableMessageEvent `source` accessor crashes tab | 2017-03-15 | New
 [1348082](https://bugzilla.mozilla.org/show_bug.cgi?id=1348082) | Report | ExtendableMessageEvent `origin` is set incorrectly | 2017-03-16 | New
-~~[1356614](https://bugzilla.mozilla.org/show_bug.cgi?id=1356614)~~ | Report | Response parsing inconsistent following a 204 response | 2017-04-14 | Invalid
+[1356614](https://bugzilla.mozilla.org/show_bug.cgi?id=1356614) | Report | Response parsing inconsistent following a 204 response | 2017-04-14 | New
 [1363815](https://bugzilla.mozilla.org/show_bug.cgi?id=1363815) | Report | RTCPeerConnection: Attempting to view RTCPeerConnection.prototype contents in web console results in TypeError | 2017-05-10 | New
 [1363848](https://bugzilla.mozilla.org/show_bug.cgi?id=1363848) | Report | Service Workers should intercept redirects for "manual" requests | 2017-05-10 | New
 [1365299](https://bugzilla.mozilla.org/show_bug.cgi?id=1365299) | Report | Response `redirected` attribute set incorrectly for intercepted requests | 2017-05-16 | New
