@@ -58,12 +58,12 @@ immutable-prototype-serviceworker.html                      |            |      
 importScripts.html                                          | 2017-05-05 | 2017-05-08 | [2864783002](https://codereview.chromium.org/2864783002/)
 indexeddb.html                                              | 2017-05-05 |            | [2867573002](https://codereview.chromium.org/2867573002/)
 insecure-parent-frame.html                                  | 2017-05-09 |            | [2869093002](https://codereview.chromium.org/2869093002/)
-install-event-type.html                                     | 2017-05-09 |            | [2865313003](https://codereview.chromium.org/2865313003/)
-interfaces.html                                             | 2017-05-09 |            | [2865313003](https://codereview.chromium.org/2865313003/)
-invalid-blobtype.html                                       | 2017-05-09 |            | [2865313003](https://codereview.chromium.org/2865313003/)
-invalid-header.html                                         | 2017-05-09 |            | [2865313003](https://codereview.chromium.org/2865313003/)
+install-event-type.html                                     | 2017-05-09 | 2017-05-18 | [2865313003](https://codereview.chromium.org/2865313003/)
+interfaces.html                                             | 2017-05-09 | 2017-05-18 | [2865313003](https://codereview.chromium.org/2865313003/)
+invalid-blobtype.html                                       | 2017-05-09 | 2017-05-18 | [2865313003](https://codereview.chromium.org/2865313003/)
+invalid-header.html                                         | 2017-05-09 | 2017-05-18 | [2865313003](https://codereview.chromium.org/2865313003/)
 iso-latin1-header.html                                      | 2017-05-11 | 2017-05-12 | [2878683002](https://codereview.chromium.org/2878683002/)
-multiple-register.html                                      | 2017-05-09 |            | [2865313003](https://codereview.chromium.org/2865313003/)
+multiple-register.html                                      | 2017-05-09 | 2017-05-18 | [2865313003](https://codereview.chromium.org/2865313003/)
 navigation-redirect-body.html                               | 2017-05-10 | 2017-05-17 | [2872363002](https://codereview.chromium.org/2872363002/)
 navigation-redirect.html                                    | 2017-05-10 | 2017-05-17 | [2872363002](https://codereview.chromium.org/2872363002/)
 navigation-redirect-to-http.html                            | 2017-05-10 | 2017-05-17 | [2872363002](https://codereview.chromium.org/2872363002/)
@@ -76,21 +76,21 @@ postmessage-msgport-to-client.html                          | 2017-05-12 | 2017-
 postmessage-to-client.html                                  | 2017-05-12 | 2017-05-15 | [2875383002](https://codereview.chromium.org/2875383002/)
 ready.html                                                  | 2017-05-12 | 2017-05-16 | [2880823002](https://codereview.chromium.org/2880823002/)
 redirected-response.html                                    | 2017-05-16 |            | [2878003003](https://codereview.chromium.org/2878003003/)
-referer.html                                                | 2017-05-16 |            | [2883373002](https://codereview.chromium.org/2883373002/)
-referrer-policy-header.html                                 | 2017-05-16 |            | [2883373002](https://codereview.chromium.org/2883373002/)
-register-default-scope.html                                 | 2017-05-16 |            | [2892473003](https://codereview.chromium.org/2892473003/)
-register-foreign-fetch-errors.html                          | 2017-05-16 |            | [2892473003](https://codereview.chromium.org/2892473003/)
-register-same-scope-different-script-url.html               | 2017-05-16 |            | [2892473003](https://codereview.chromium.org/2892473003/)
-register-wait-forever-in-install-worker.html                | 2017-05-16 |            | [2892473003](https://codereview.chromium.org/2892473003/)
-registration-end-to-end.html                                |            |            |
-registration-events.html                                    |            |            |
-registration-service-worker-attributes.html                 |            |            |
-rejections.html                                             |            |            |
-request-body-blob.html                                      |            |            |
-request-end-to-end.html                                     |            |            |
-resource-timing.html                                        |            |            |
-respond-with-readable-stream.html                           |            |            |
-respond-with-response-body-with-invalid-chunk.html          |            |            |
+referer.html                                                | 2017-05-16 | 2017-05-18 | [2883373002](https://codereview.chromium.org/2883373002/)
+referrer-policy-header.html                                 | 2017-05-16 | 2017-05-18 | [2883373002](https://codereview.chromium.org/2883373002/)
+register-default-scope.html                                 | 2017-05-16 | 2017-05-18 | [2892473003](https://codereview.chromium.org/2892473003/)
+register-foreign-fetch-errors.html                          | 2017-05-16 | 2017-05-18 | [2892473003](https://codereview.chromium.org/2892473003/)
+register-same-scope-different-script-url.html               | 2017-05-16 | 2017-05-18 | [2892473003](https://codereview.chromium.org/2892473003/)
+register-wait-forever-in-install-worker.html                | 2017-05-16 | 2017-05-18 | [2892473003](https://codereview.chromium.org/2892473003/)
+registration-end-to-end.html                                | 2017-05-17 | 2017-05-18 | [2893743003](https://codereview.chromium.org/2893743003/)
+registration-events.html                                    | 2017-05-17 | 2017-05-18 | [2893743003](https://codereview.chromium.org/2893743003/)
+registration-service-worker-attributes.html                 | 2017-05-17 | 2017-05-18 | [2893743003](https://codereview.chromium.org/2893743003/)
+rejections.html                                             | 2017-05-18 |            | [2888823005](https://codereview.chromium.org/2888823005/)
+request-body-blob.html                                      | 2017-05-18 |            | [2889153004](https://codereview.chromium.org/2889153004/)
+request-end-to-end.html                                     | 2017-05-18 |            | [2889153004](https://codereview.chromium.org/2889153004/)
+resource-timing.html                                        | 2017-05-18 |            | [2895473002](https://codereview.chromium.org/2895473002/)
+respond-with-readable-stream.html                           | 2017-05-18 |            | [2893793004](https://codereview.chromium.org/2893793004/)
+respond-with-response-body-with-invalid-chunk.html          | 2017-05-18 |            | [2893793004](https://codereview.chromium.org/2893793004/)
 sandbox-iframe-register-link-element.html                   |            |            |
 service-worker-csp-connect.html                             |            |            |
 service-worker-csp-default.html                             |            |            |
