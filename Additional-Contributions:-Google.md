@@ -10,6 +10,7 @@ ID        | Type | Title        | Created | Status
 [705685](https://bugs.chromium.org/p/chromium/issues/detail?id=705685) | Report | Implement `Client#type` | 2017-03-27 | Unconfirmed
 [709591](https://bugs.chromium.org/p/chromium/issues/detail?id=709591) | Report | Lifecycle events incorrectly continue following rejection of any "extend lifetime" promise | 2017-04-07 | Unconfirmed
 [723037](https://bugs.chromium.org/p/chromium/issues/detail?id=723037) | Report | Pass the web-platform-test: register-wait-forever-in-install.https.html | 2017-05-16 | Available
+[724212](https://bugs.chromium.org/p/chromium/issues/detail?id=724212) | Report | Update credentialmanager LayoutTests to use shared "resource" file | 2017-05-19 | Assigned
 
 **[testthewebforward.org](http://testthewebforward.org)**
 
@@ -61,6 +62,8 @@ ID        | Type | Title        | Created | Status
 ~~[1097](https://github.com/w3c/ServiceWorker/pull/1097)~~ | Patch | Cast `resolveWith` argument to a Promise | 2017-03-30 | Invalid
 [1132](https://github.com/w3c/ServiceWorker/pull/1132) | Patch | Remove duplicate step from "Update" algorithm | 2017-04-24 | Merged
 [1136](https://github.com/w3c/ServiceWorker/pull/1136) | Patch | Editorial: Simplify `ready` | 2017-05-05 | Merged
+[1145](https://github.com/w3c/ServiceWorker/pull/1145) | Patch | Editorial: Correct grammar of informative note | 2017-05-18 - New
+[1146](https://github.com/w3c/ServiceWorker/issues/1146) | Report | "Unregister" operation may be interrupted by `ServiceWorker#postMessage` |  2017-05-18 | New
 
 **[Permissions specification](https://github.com/w3c/permissions)**
 
