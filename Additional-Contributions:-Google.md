@@ -94,15 +94,15 @@ ID        | Type | Title        | Created | Status
 
 ID        | Type | Title        | Created | Status
 ----------|------|--------------|---------|--------
-[30160](https://bugs.python.org/issue30160) | Report | BaseHTTPRequestHandler.wfile: supported usage unclear | 2017-04-25 | Open
-[1300](https://github.com/python/cpython/pull/1300) | Patch | Clarify intended usage of request handler stream | 2017-04-26 | New
+[30160](https://bugs.python.org/issue30160) | Report | BaseHTTPRequestHandler.wfile: supported usage unclear | 2017-04-25 | Fixed
+[1300](https://github.com/python/cpython/pull/1300) | Patch | Clarify intended usage of request handler stream | 2017-04-26 | Merged
 
 **[webdriver-rust](https://github.com/mozilla/webdriver-rust)**
 
 ID        | Type | Title        | Created | Status
 ----------|------|--------------|---------|--------
 [62](https://github.com/mozilla/webdriver-rust/pull/62) | Patch | Correct response headers | 2017-01-24 | Merged
-[63](https://github.com/mozilla/webdriver-rust/issues/63) | Report | Error response body specified incorrectly | 2017-01-24 | Submitted
+[63](https://github.com/mozilla/webdriver-rust/issues/63) | Report | Error response body specified incorrectly | 2017-01-24 | Fixed
 
 **[Bikeshed specification authoring tool](https://github.com/tabatkins/bikeshed)**
 
