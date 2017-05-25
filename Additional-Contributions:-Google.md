@@ -64,6 +64,7 @@ ID        | Type | Title        | Created | Status
 [1136](https://github.com/w3c/ServiceWorker/pull/1136) | Patch | Editorial: Simplify `ready` | 2017-05-05 | Merged
 [1145](https://github.com/w3c/ServiceWorker/pull/1145) | Patch | Editorial: Correct grammar of informative note | 2017-05-18 - New
 [1146](https://github.com/w3c/ServiceWorker/issues/1146) | Report | "Unregister" operation may be interrupted by `ServiceWorker#postMessage` |  2017-05-18 | New
+[1149](https://github.com/w3c/ServiceWorker/pull/1149) | Patch | Editorial: correct typos in <link> element example | 2017-05-22 | Merged
 
 **[Permissions specification](https://github.com/w3c/permissions)**
 
@@ -77,6 +78,17 @@ ID        | Type | Title        | Created | Status
 ----------|------|--------------|---------|--------
 [533](https://github.com/whatwg/fetch/pull/533) | Patch | Editorial: correct typo | 2017-05-01 | Merged
 [537](https://github.com/whatwg/fetch/pull/537) | Patch | Editorial: rename "basic fetch" to "scheme fetch" | 2017-05-03 | Merged
+
+**[HTML Standard](https://github.com/whatwg/html)**
+
+ID        | Type | Title        | Created | Status
+----------|------|--------------|---------|--------
+[2703](https://github.com/whatwg/html/pull/2703) | Patch | Editorial: export Web Worker "closing" dfn | 2017-05-22 | Merged
+
+**[Revision of HTTP/1.1 (RFC2616)](https://github.com/httpwg/http11bis)**
+ID        | Type | Title        | Created | Status
+----------|------|--------------|---------|--------
+[26](https://github.com/httpwg/http11bis/issues/26) | Report | Under-specified: parsing behavior following 204 response | 2017-05-24 | Open
 
 **[Python](https://github.com/python/cpython)**
 
