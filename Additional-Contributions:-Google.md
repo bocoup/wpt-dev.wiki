@@ -62,7 +62,7 @@ ID        | Type | Title        | Created | Status
 ~~[1097](https://github.com/w3c/ServiceWorker/pull/1097)~~ | Patch | Cast `resolveWith` argument to a Promise | 2017-03-30 | Invalid
 [1132](https://github.com/w3c/ServiceWorker/pull/1132) | Patch | Remove duplicate step from "Update" algorithm | 2017-04-24 | Merged
 [1136](https://github.com/w3c/ServiceWorker/pull/1136) | Patch | Editorial: Simplify `ready` | 2017-05-05 | Merged
-[1145](https://github.com/w3c/ServiceWorker/pull/1145) | Patch | Editorial: Correct grammar of informative note | 2017-05-18 - New
+[1145](https://github.com/w3c/ServiceWorker/pull/1145) | Patch | Editorial: Correct grammar of informative note | 2017-05-18 - Merged
 [1146](https://github.com/w3c/ServiceWorker/issues/1146) | Report | "Unregister" operation may be interrupted by `ServiceWorker#postMessage` |  2017-05-18 | New
 [1149](https://github.com/w3c/ServiceWorker/pull/1149) | Patch | Editorial: correct typos in `<link>` element example | 2017-05-22 | Merged
 
