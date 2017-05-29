@@ -53,7 +53,7 @@ fetch-response-taint.html                                   | 2017-05-02 | 2017-
 fetch-response-xhr.html                                     | 2017-05-05 | 2017-05-09 | [2862353002](https://codereview.chromium.org/2862353002/)
 getregistration.html                                        | 2017-05-03 | 2017-05-03 | [2853383004](https://codereview.chromium.org/2853383004/)
 getregistrations.html                                       | 2017-05-03 | 2017-05-03 | [2853383004](https://codereview.chromium.org/2853383004/)
-http-to-https-redirect-and-register.html                    |            |            |
+http-to-https-redirect-and-register.html                    | 2017-05-29 |            | [2911073002](https://codereview.chromium.org/2911073002/)
 immutable-prototype-serviceworker.html                      |            |            |
 importScripts.html                                          | 2017-05-05 | 2017-05-08 | [2864783002](https://codereview.chromium.org/2864783002/)
 indexeddb.html                                              | 2017-05-05 |            | [2867573002](https://codereview.chromium.org/2867573002/)
@@ -112,5 +112,5 @@ unregister-then-register.html                               | 2017-05-25 | 2017-
 unregister-then-register-new-script.html                    | 2017-05-25 | 2017-05-29 | [2904123002](https://codereview.chromium.org/2904123002/)
 update.html                                                 | 2017-05-25 | 2017-05-29 | [2904063003](https://codereview.chromium.org/2904063003/)
 update-served-from-cache.html                               | 2017-05-25 | 2017-05-29 | [2904063003](https://codereview.chromium.org/2904063003/)
-waiting.html                                                |            |            |
+waiting.html                                                |            |            | blocked on global state tracking solution; see [w3c/wpt #5206](https://github.com/w3c/web-platform-tests/pull/5206)
 windowclient-navigate.html                                  | 2017-05-26 |            | [2906963002](https://codereview.chromium.org/2906963002/)
