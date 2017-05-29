@@ -11,6 +11,7 @@ ID        | Type | Title        | Created | Status
 [709591](https://bugs.chromium.org/p/chromium/issues/detail?id=709591) | Report | Lifecycle events incorrectly continue following rejection of any "extend lifetime" promise | 2017-04-07 | Unconfirmed
 [723037](https://bugs.chromium.org/p/chromium/issues/detail?id=723037) | Report | Pass the web-platform-test: register-wait-forever-in-install.https.html | 2017-05-16 | Available
 [724212](https://bugs.chromium.org/p/chromium/issues/detail?id=724212) | Report | Update credentialmanager LayoutTests to use shared "resource" file | 2017-05-19 | Assigned
+~~[726327](https://bugs.chromium.org/p/chromium/issues/detail?id=726327)~~ | Report | Service workers do not intercept synchronous XHR | 2017-05-25 | Duplicate
 
 **[testthewebforward.org](http://testthewebforward.org)**
 
@@ -65,6 +66,7 @@ ID        | Type | Title        | Created | Status
 [1145](https://github.com/w3c/ServiceWorker/pull/1145) | Patch | Editorial: Correct grammar of informative note | 2017-05-18 - Merged
 [1146](https://github.com/w3c/ServiceWorker/issues/1146) | Report | "Unregister" operation may be interrupted by `ServiceWorker#postMessage` |  2017-05-18 | New
 [1149](https://github.com/w3c/ServiceWorker/pull/1149) | Patch | Editorial: correct typos in `<link>` element example | 2017-05-22 | Merged
+[1150](https://github.com/w3c/ServiceWorker/pull/1150) | Patch | Editorial: Correct value references | 2017-05-25 | Merged
 
 **[Permissions specification](https://github.com/w3c/permissions)**
 
