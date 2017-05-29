@@ -54,7 +54,7 @@ fetch-response-xhr.html                                     | 2017-05-05 | 2017-
 getregistration.html                                        | 2017-05-03 | 2017-05-03 | [2853383004](https://codereview.chromium.org/2853383004/)
 getregistrations.html                                       | 2017-05-03 | 2017-05-03 | [2853383004](https://codereview.chromium.org/2853383004/)
 http-to-https-redirect-and-register.html                    | 2017-05-29 |            | [2911073002](https://codereview.chromium.org/2911073002/)
-immutable-prototype-serviceworker.html                      |            |            |
+immutable-prototype-serviceworker.html                      |            |            | blocked on [w3c/wpt #5788](https://github.com/w3c/web-platform-tests/pull/5788)
 importScripts.html                                          | 2017-05-05 | 2017-05-08 | [2864783002](https://codereview.chromium.org/2864783002/)
 indexeddb.html                                              | 2017-05-05 |            | [2867573002](https://codereview.chromium.org/2867573002/)
 insecure-parent-frame.html                                  | 2017-05-09 |            | [2869093002](https://codereview.chromium.org/2869093002/)
