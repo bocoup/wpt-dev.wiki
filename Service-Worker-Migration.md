@@ -67,15 +67,15 @@ multiple-register.html                                      | 2017-05-09 | 2017-
 navigation-redirect-body.html                               | 2017-05-10 | 2017-05-17 | [2872363002](https://codereview.chromium.org/2872363002/)
 navigation-redirect.html                                    | 2017-05-10 | 2017-05-17 | [2872363002](https://codereview.chromium.org/2872363002/)
 navigation-redirect-to-http.html                            | 2017-05-10 | 2017-05-17 | [2872363002](https://codereview.chromium.org/2872363002/)
-onactivate-script-error.html                                | 2017-05-10 |            | [2873373004](https://codereview.chromium.org/2873373004/)
-oninstall-script-error.html                                 | 2017-05-10 |            |
+onactivate-script-error.html                                | 2017-05-10 | 2017-05-19 | [2873373004](https://codereview.chromium.org/2873373004/)
+~~oninstall-script-error.html~~                             |            |            | invalid; removed by yiyix@ (via [2734783002](https://codereview.chromium.org/2734783002/))
 opaque-response-in-memorycache.html                         | 2017-05-11 | 2017-05-12 | [2877673004](https://codereview.chromium.org/2877673004/)
 performance-timeline.html                                   | 2017-05-11 | 2017-05-12 | [2882483002](https://codereview.chromium.org/2882483002/)
 postmessage.html                                            | 2017-05-12 | 2017-05-15 | [2875383002](https://codereview.chromium.org/2875383002/)
 postmessage-msgport-to-client.html                          | 2017-05-12 | 2017-05-15 | [2875383002](https://codereview.chromium.org/2875383002/)
 postmessage-to-client.html                                  | 2017-05-12 | 2017-05-15 | [2875383002](https://codereview.chromium.org/2875383002/)
 ready.html                                                  | 2017-05-12 | 2017-05-16 | [2880823002](https://codereview.chromium.org/2880823002/)
-redirected-response.html                                    | 2017-05-16 |            | [2878003003](https://codereview.chromium.org/2878003003/)
+redirected-response.html                                    | 2017-05-16 | 2017-05-19 | [2878003003](https://codereview.chromium.org/2878003003/)
 referer.html                                                | 2017-05-16 | 2017-05-18 | [2883373002](https://codereview.chromium.org/2883373002/)
 referrer-policy-header.html                                 | 2017-05-16 | 2017-05-18 | [2883373002](https://codereview.chromium.org/2883373002/)
 register-default-scope.html                                 | 2017-05-16 | 2017-05-18 | [2892473003](https://codereview.chromium.org/2892473003/)
@@ -85,32 +85,32 @@ register-wait-forever-in-install-worker.html                | 2017-05-16 | 2017-
 registration-end-to-end.html                                | 2017-05-17 | 2017-05-18 | [2893743003](https://codereview.chromium.org/2893743003/)
 registration-events.html                                    | 2017-05-17 | 2017-05-18 | [2893743003](https://codereview.chromium.org/2893743003/)
 registration-service-worker-attributes.html                 | 2017-05-17 | 2017-05-18 | [2893743003](https://codereview.chromium.org/2893743003/)
-rejections.html                                             | 2017-05-18 |            | [2888823005](https://codereview.chromium.org/2888823005/)
-request-body-blob.html                                      | 2017-05-18 |            | [2889153004](https://codereview.chromium.org/2889153004/)
-request-end-to-end.html                                     | 2017-05-18 |            | [2889153004](https://codereview.chromium.org/2889153004/)
-resource-timing.html                                        | 2017-05-18 |            | [2895473002](https://codereview.chromium.org/2895473002/)
-respond-with-readable-stream.html                           | 2017-05-18 |            | [2893793004](https://codereview.chromium.org/2893793004/)
-respond-with-response-body-with-invalid-chunk.html          | 2017-05-18 |            | [2893793004](https://codereview.chromium.org/2893793004/)
-sandbox-iframe-register-link-element.html                   |            |            |
-service-worker-csp-connect.html                             |            |            |
-service-worker-csp-default.html                             |            |            |
-service-worker-csp-script.html                              |            |            |
-serviceworkerobject-scripturl.html                          |            |            |
-shared-worker-controlled.html                               |            |            |
-skip-waiting.html                                           |            |            |
-skip-waiting-installed.html                                 |            |            |
-skip-waiting-using-registration.html                        |            |            |
-skip-waiting-without-client.html                            |            |            |
-skip-waiting-without-using-registration.html                |            |            |
-state.html                                                  |            |            |
-synced-state.html                                           |            |            |
-sync-xhr-doesnt-deadlock.html                               |            |            |
-uncontrolled-page.html                                      |            |            |
-unregister-controller.html                                  |            |            |
-unregister.html                                             |            |            |
-unregister-then-register.html                               |            |            |
-unregister-then-register-new-script.html                    |            |            |
-update.html                                                 |            |            |
-update-served-from-cache.html                               |            |            |
+rejections.html                                             | 2017-05-18 | 2017-05-19 | [2888823005](https://codereview.chromium.org/2888823005/)
+request-body-blob.html                                      | 2017-05-18 | 2017-05-22 | [2889153004](https://codereview.chromium.org/2889153004/)
+request-end-to-end.html                                     | 2017-05-18 | 2017-05-22 | [2889153004](https://codereview.chromium.org/2889153004/)
+resource-timing.html                                        | 2017-05-18 | 2017-05-19 | [2895473002](https://codereview.chromium.org/2895473002/)
+respond-with-readable-stream.html                           | 2017-05-18 | 2017-05-19 | [2893793004](https://codereview.chromium.org/2893793004/)
+respond-with-response-body-with-invalid-chunk.html          | 2017-05-18 | 2017-05-19 | [2893793004](https://codereview.chromium.org/2893793004/)
+sandbox-iframe-register-link-element.html                   | 2017-05-19 | 2017-05-22 | [2896643002](https://codereview.chromium.org/2896643002/)
+service-worker-csp-connect.html                             | 2017-05-19 | 2017-05-22 | [2892273002](https://codereview.chromium.org/2892273002/)
+service-worker-csp-default.html                             | 2017-05-19 | 2017-05-22 | [2892273002](https://codereview.chromium.org/2892273002/)
+service-worker-csp-script.html                              | 2017-05-19 | 2017-05-22 | [2892273002](https://codereview.chromium.org/2892273002/)
+serviceworkerobject-scripturl.html                          | 2017-05-19 | 2017-05-22 | [2894883003](https://codereview.chromium.org/2894883003/)
+shared-worker-controlled.html                               | 2017-05-23 | 2017-05-26 | [2897113002](https://codereview.chromium.org/2897113002/)
+skip-waiting.html                                           | 2017-05-23 | 2017-05-29 | [2900183002](https://codereview.chromium.org/2900183002/)
+skip-waiting-installed.html                                 | 2017-05-23 | 2017-05-29 | [2900183002](https://codereview.chromium.org/2900183002/)
+skip-waiting-using-registration.html                        | 2017-05-23 | 2017-05-29 | [2900183002](https://codereview.chromium.org/2900183002/)
+skip-waiting-without-client.html                            | 2017-05-23 | 2017-05-29 | [2900183002](https://codereview.chromium.org/2900183002/)
+skip-waiting-without-using-registration.html                | 2017-05-23 | 2017-05-29 | [2900183002](https://codereview.chromium.org/2900183002/)
+state.html                                                  | 2017-05-24 |            | [2899343003](https://codereview.chromium.org/2899343003/)
+synced-state.html                                           | 2017-05-24 |            | [2899343003](https://codereview.chromium.org/2899343003/)
+sync-xhr-doesnt-deadlock.html                               | 2017-05-24 |            | [2907443002](https://codereview.chromium.org/2907443002/)
+uncontrolled-page.html                                      | 2017-05-24 | 2017-05-26 | [2897313003](https://codereview.chromium.org/2897313003/)
+unregister-controller.html                                  | 2017-05-25 | 2017-05-29 | [2904123002](https://codereview.chromium.org/2904123002/)
+unregister.html                                             | 2017-05-25 | 2017-05-29 | [2904123002](https://codereview.chromium.org/2904123002/)
+unregister-then-register.html                               | 2017-05-25 | 2017-05-29 | [2904123002](https://codereview.chromium.org/2904123002/)
+unregister-then-register-new-script.html                    | 2017-05-25 | 2017-05-29 | [2904123002](https://codereview.chromium.org/2904123002/)
+update.html                                                 | 2017-05-25 | 2017-05-29 | [2904063003](https://codereview.chromium.org/2904063003/)
+update-served-from-cache.html                               | 2017-05-25 | 2017-05-29 | [2904063003](https://codereview.chromium.org/2904063003/)
 waiting.html                                                |            |            |
-windowclient-navigate.html                                  |            |            |
+windowclient-navigate.html                                  | 2017-05-26 |            | [2906963002](https://codereview.chromium.org/2906963002/)
