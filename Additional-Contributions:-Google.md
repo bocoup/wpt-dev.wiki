@@ -67,6 +67,8 @@ ID        | Type | Title        | Created | Status
 [1146](https://github.com/w3c/ServiceWorker/issues/1146) | Report | "Unregister" operation may be interrupted by `ServiceWorker#postMessage` |  2017-05-18 | New
 [1149](https://github.com/w3c/ServiceWorker/pull/1149) | Patch | Editorial: correct typos in `<link>` element example | 2017-05-22 | Merged
 [1150](https://github.com/w3c/ServiceWorker/pull/1150) | Patch | Editorial: Correct value references | 2017-05-25 | Merged
+~~[1152](https://github.com/w3c/ServiceWorker/pull/1152)~~ | Patch | Editorial: correct method control flow | 2017-05-26 | Merged, reverted, and re-implemented via [6281143](https://github.com/w3c/ServiceWorker/commit/62811434324a5d00cfbb236fc736a2eeaf36a19d)
+[1156](https://github.com/w3c/ServiceWorker/issues/1156) | Report | Dynamic Event Handler Registration | 2017-05-30 | New
 
 **[Permissions specification](https://github.com/w3c/permissions)**
 
@@ -86,6 +88,7 @@ ID        | Type | Title        | Created | Status
 ID        | Type | Title        | Created | Status
 ----------|------|--------------|---------|--------
 [2703](https://github.com/whatwg/html/pull/2703) | Patch | Editorial: export Web Worker "closing" dfn | 2017-05-22 | Merged
+[2721](https://github.com/whatwg/html/pull/2721) | Patch | Meta: Specify definition type | 2017-05-30 | Merged
 
 **[Revision of HTTP/1.1 (RFC2616)](https://github.com/httpwg/http11bis)**
 ID        | Type | Title        | Created | Status
