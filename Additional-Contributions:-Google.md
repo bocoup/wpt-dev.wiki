@@ -136,7 +136,7 @@ ID        | Type | Title        | Created | Status
 ID        | Type | Title        | Created | Status
 ----------|------|--------------|---------|--------
 [1195](https://github.com/w3c/webrtc-pc/issues/1195) | Report | iceCandidatePoolSize type mismatch (minor spec bug) | 2017-05-10 | Fixed
-[1199](https://github.com/w3c/webrtc-pc/issues/1199) | Report | RTCPeerConnectionIceEvent parameter: RTCPeerConnectionIceEventInit eventInitDict is optional | 2017-05-10 | Submitted
+[1199](https://github.com/w3c/webrtc-pc/issues/1199) | Report | RTCPeerConnectionIceEvent parameter: RTCPeerConnectionIceEventInit eventInitDict is optional | 2017-05-10 | Fixed
 [1324](https://github.com/w3c/webrtc-pc/issues/1324) | Report | Possibly incorrect language in "generateCertificate" description | 2017-06-7 | Fixed
 
 
