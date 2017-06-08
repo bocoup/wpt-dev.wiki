@@ -91,6 +91,7 @@ ID        | Type | Title        | Created | Status
 [2721](https://github.com/whatwg/html/pull/2721) | Patch | Meta: Specify definition type | 2017-05-30 | Merged
 
 **[Revision of HTTP/1.1 (RFC2616)](https://github.com/httpwg/http11bis)**
+
 ID        | Type | Title        | Created | Status
 ----------|------|--------------|---------|--------
 [26](https://github.com/httpwg/http11bis/issues/26) | Report | Under-specified: parsing behavior following 204 response | 2017-05-24 | Open
@@ -136,6 +137,6 @@ ID        | Type | Title        | Created | Status
 ----------|------|--------------|---------|--------
 [1195](https://github.com/w3c/webrtc-pc/issues/1195) | Report | iceCandidatePoolSize type mismatch (minor spec bug) | 2017-05-10 | Fixed
 [1199](https://github.com/w3c/webrtc-pc/issues/1199) | Report | RTCPeerConnectionIceEvent parameter: RTCPeerConnectionIceEventInit eventInitDict is optional | 2017-05-10 | Submitted
-
+[1324](https://github.com/w3c/webrtc-pc/issues/1324) | Report | Possibly incorrect language in "generateCertificate" description | 2017-06-7 | Fixed
 
 
