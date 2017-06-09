@@ -140,7 +140,7 @@ ID        | Type | Title        | Created | Status
 
 ID        | Type | Title        | Created | Status
 ----------|------|--------------|---------|--------
-[359](https://github.com/w3c/permissions/pull/143) | Report | [EnforceRange] should normatively specify RangeError | 2017-05-10 | Closed, no change
+[359](https://github.com/heycam/webidl/pull/359) | Report | [EnforceRange] should normatively specify RangeError | 2017-05-10 | Closed, no change
 
 
 **[WebRTC specification](https://github.com/w3c/webrtc-pc)**
