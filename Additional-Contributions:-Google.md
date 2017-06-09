@@ -54,6 +54,17 @@ ID        | Type | Title        | Created | Status
 [892](https://github.com/w3c/webdriver/pull/892) | Patch | Correct algorithm definition | 2017-04-10 | Merged
 [883](https://github.com/w3c/webdriver/pull/883) | Patch | Simplify definition of "readiness state" | 2017-04-05 | Merged
 [901](https://github.com/w3c/webdriver/pull/901) | Patch | Correct specification of command arguments | 2017-04-24 | Merged
+[935](https://github.com/w3c/webdriver/pull/935) | Patch | Find Element(s): check for null documentElement | 2017-06-02 | Merged
+[937](https://github.com/w3c/webdriver/pull/937) | Patch | find: remove repeated algorithm step | 2017-06-05 | Merged
+[938](https://github.com/w3c/webdriver/pull/938) | Patch | find: Avoid reliance on property value | 2017-06-05 | Merged
+[939](https://github.com/w3c/webdriver/pull/939) | Patch | find: Correct implementation of "xpath" strategy | 2017-06-05 | Merged
+[941](https://github.com/w3c/webdriver/pull/941) | Patch | find: Account for WebDriver error from locator | 2017-06-06 | New
+[942](https://github.com/w3c/webdriver/pull/942) | Patch | Pointer actions: correct algorithm reference | 2017-06-06 | New
+[943](https://github.com/w3c/webdriver/pull/943) | Patch | JSON clone: correct cycle detection | 2017-06-06 | New
+[944](https://github.com/w3c/webdriver/pull/944) | Patch | Find Element: Account for WebDriver err from find | 2017-06-06 | New
+[945](https://github.com/w3c/webdriver/pull/945) | Patch | Go: Remove unnecessary step | 2017-06-07 | New
+[946](https://github.com/w3c/webdriver/pull/946) | Patch | Go: Correct typo | 2017-06-07 | Merged
+[950](https://github.com/w3c/webdriver/issues/950) | Report | Timeout-based behavior may be untestable | 2017-06-09 | New
 
 **[Service Worker specification](https://github.com/w3c/ServiceWorker)**
 
@@ -75,6 +86,7 @@ ID        | Type | Title        | Created | Status
 ID        | Type | Title        | Created | Status
 ----------|------|--------------|---------|--------
 [143](https://github.com/w3c/permissions/pull/143) | Patch | chore(perm interface): Fix return value handling | 2017-04-26 | New
+[149](https://github.com/w3c/permissions/pull/149) | Patch | chore(example): Escape special character | 2017-06-02 | New
 
 **[Fetch specification](https://github.com/whatwg/fetch)**
 
