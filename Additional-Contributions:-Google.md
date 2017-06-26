@@ -65,9 +65,9 @@ ID        | Type | Title        | Created | Status
 [945](https://github.com/w3c/webdriver/pull/945) | Patch | Go: Remove unnecessary step | 2017-06-07 | New
 [946](https://github.com/w3c/webdriver/pull/946) | Patch | Go: Correct typo | 2017-06-07 | Merged
 [950](https://github.com/w3c/webdriver/issues/950) | Report | Timeout-based behavior may be untestable | 2017-06-09 | New
-[952](https://github.com/w3c/webdriver/pull/952) | Patch | Scope extension commands to current session | 2017-06-20 | New
-[953](https://github.com/w3c/webdriver/pull/953) | Patch | Normalize references to URL templates | 2017-06-20 | New
-[954](https://github.com/w3c/webdriver/pull/954) | Patch | Scope extension commands to current session | 2017-06-20 | New
+~~[952](https://github.com/w3c/webdriver/pull/952)~~ | Patch | Scope extension commands to current session | 2017-06-20 | Closed
+[953](https://github.com/w3c/webdriver/pull/953) | Patch | Normalize references to URL templates | 2017-06-20 | Merged
+~~[954](https://github.com/w3c/webdriver/pull/954)~~ | Patch | Account for "Status" command in processing model | 2017-06-20 | Merged
 [956](https://github.com/w3c/webdriver/pull/956) | Patch | Account for any session-independent commands | 2017-06-21 | Merged
 [956](https://github.com/w3c/webdriver/pull/959) | Patch | Correct "error" example | 2017-06-21 | Merged
 [961](https://github.com/w3c/webdriver/issues/961) | Report | Allow extensions to specify session-based commands | 2017-06-21 | New
