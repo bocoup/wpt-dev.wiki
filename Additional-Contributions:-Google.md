@@ -68,6 +68,10 @@ ID        | Type | Title        | Created | Status
 [952](https://github.com/w3c/webdriver/pull/952) | Patch | Scope extension commands to current session | 2017-06-20 | New
 [953](https://github.com/w3c/webdriver/pull/953) | Patch | Normalize references to URL templates | 2017-06-20 | New
 [954](https://github.com/w3c/webdriver/pull/954) | Patch | Scope extension commands to current session | 2017-06-20 | New
+[956](https://github.com/w3c/webdriver/pull/956) | Patch | Account for any session-independent commands | 2017-06-21 | Merged
+[956](https://github.com/w3c/webdriver/pull/959) | Patch | Correct "error" example | 2017-06-21 | Merged
+[961](https://github.com/w3c/webdriver/issues/961) | Report | Allow extensions to specify session-based commands | 2017-06-21 | New
+[962](https://github.com/w3c/webdriver/pull/962) | Patch | Define extension command URI parts as templates | 2017-0622 | New
 
 **[Service Worker specification](https://github.com/w3c/ServiceWorker)**
 
@@ -91,6 +95,7 @@ ID        | Type | Title        | Created | Status
 [143](https://github.com/w3c/permissions/pull/143) | Patch | chore(perm interface): Fix return value handling | 2017-04-26 | New
 [149](https://github.com/w3c/permissions/pull/149) | Patch | chore(example): Escape special character | 2017-06-02 | New
 [151](https://github.com/w3c/permissions/pull/151) | Patch |  Introduce "Automation" section | 2017-06-20 | New
+[153](https://github.com/w3c/permissions/issues/153) | Report | "Requesting more permission" algorithms are tightly coupled to prompts | 2017-06-23 | New
 
 **[Fetch specification](https://github.com/whatwg/fetch)**
 
