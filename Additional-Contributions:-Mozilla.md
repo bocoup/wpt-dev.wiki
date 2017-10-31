@@ -32,3 +32,11 @@ ID        | Type | Title        | Created | Status
 ----------|------|--------------|---------|--------
 [169747](https://bugs.webkit.org/show_bug.cgi?id=169747) | Report | _blank / _self / _parent / _top browsing context names should be case-insensitive | 2017-03-16 | Fixed
 [169467](https://bugs.webkit.org/show_bug.cgi?id=169467) | Report |  iframe `window.parent` should return null when iframe element removed | 2017-03-10 | New
+
+
+**Edge**
+
+ID        | Type | Title        | Created | Status
+----------|------|--------------|---------|--------
+[14320545](https://developer.microsoft.com/en-us/microsoft-edge/platform/issues/14320545/) | Report | All navigations from onunload handlers should be disallowed | 2017-10-20 | Assigned
+
