@@ -14,3 +14,9 @@ Curious or satisfying things found in web standards specs.
     
     -- [WHATWG HTML 2.6.3 The DOMStringList interface](https://html.spec.whatwg.org/#the-domstringlist-interface)
 
+* [RFC 2119: Further Key Words for Use in RFCs to Indicate Requirement Levels](https://tools.ietf.org/html/rfc6919#section-1)
+
+    > The key words "MUST (BUT WE KNOW YOU WON'T)", "SHOULD CONSIDER",
+   "REALLY SHOULD NOT", "OUGHT TO", "WOULD PROBABLY", "MAY WISH TO",
+   "COULD", "POSSIBLE", and "MIGHT" in this document are to be
+   interpreted as described in RFC 6919.
